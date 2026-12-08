@@ -11,7 +11,7 @@
 </p>
 
 ```console
-[  OK  ] Mounted /opt/stack ........ 30 packages
+[  OK  ] Mounted /opt/stack ........ 36 packages
 [  OK  ] Started jvm.service
 [  OK  ] Started spring-boot.service
 [  OK  ] Started kafka-consumer.service
@@ -27,7 +27,7 @@ arif@codeforge:~$ neofetch
   |  FORGE   |  Host:         Software Engineer (CSE, class of 2025)
   '----.-----'  Kernel:       Java-Backend 1.0
        |        Shell:        caffeine-zsh
-  =====+=====   Packages:     30 (/opt/stack)
+  =====+=====   Packages:     36 (/opt/stack)
                 Terminal:     rooftop, sector 7
                 Uptime:       since the first Hello World
                 Surveillance: off
@@ -72,12 +72,13 @@ arif@codeforge:~$ tree /opt/stack -L 2
 ├── cache/         redis
 ├── database/      mysql  nosql
 ├── cloud/         aws
+├── os/            kali  ubuntu  debian  rhel  windows  macos
 ├── tooling/       maven  junit  mockito
 └── extras/        js  ts  nodejs  express  react  cpp  go  python
                    html  css  postgresql  mongodb  docker  git  linux
                    arduino
 
-8 directories, 30 packages
+9 directories, 36 packages
 ```
 
 ```console
