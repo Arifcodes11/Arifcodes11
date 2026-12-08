@@ -92,18 +92,6 @@ arif@codeforge:~$ crontab -l
 0 0 * * *  snake --contributions   # feeds the snake daily at 00:00 UTC
 ```
 
-```console
-arif@codeforge:~$ curl -s https://arifcodes11.github.io | head -n 1
-<!-- transmission open: @Arifcodes -->
-
-arif@codeforge:~$ logout
-Connection to codeforge closed. End of transmission.
-```
-
-<p align="right">
-  <a href="https://arifcodes11.github.io"><b>&gt; ssh arif@codeforge</b></a>
-</p>
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2000&pause=600&color=E6EEF8&width=420&height=40&repeat=false&lines=%24+.%2Fmission_stats" alt="section"/>
 
 <p align="center">
@@ -119,6 +107,15 @@ Connection to codeforge closed. End of transmission.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/output/github-snake-dark.svg" alt="GitHub Contribution Snake"/>
+</p>
+
+```console
+arif@codeforge:~$ logout
+Connection to codeforge closed. End of transmission.
+```
+
+<p align="right">
+  <a href="https://arifcodes11.github.io"><b>&gt; ssh arif@codeforge</b></a>
 </p>
 
 <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/dystopian_footer.svg" width="100%" alt="End of transmission footer"/>
