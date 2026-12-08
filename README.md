@@ -87,10 +87,9 @@ arif@codeforge:~$ systemctl status jvm kafka-consumer ufo-watch surveillance
 ● kafka-consumer.service   active (running)   never misses an event
 ● ufo-watch.service        active (running)   they are watching back
 ○ surveillance.service     inactive (dead)    permission denied
-
-arif@codeforge:~$ crontab -l
-0 0 * * *  snake --contributions   # feeds the snake daily at 00:00 UTC
 ```
+
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2000&pause=600&color=E6EEF8&width=420&height=40&repeat=false&lines=%24+.%2Fmission_stats" alt="section"/>
 
@@ -103,6 +102,10 @@ arif@codeforge:~$ crontab -l
   <img src="https://streak-stats.demolab.com/?user=Arifcodes11&hide_border=false&background=080C1C&border=1F2E55&stroke=1F2E55&ring=FFFFFF&fire=E6EEF8&currStreakNum=FFFFFF&sideNums=96AAC8&currStreakLabel=E6EEF8&sideLabels=96AAC8&dates=6B7FA3" alt="GitHub Streak"/>
 </p>
 
+```console
+arif@codeforge:~$ crontab -l
+0 0 * * *  snake --contributions   # feeds the snake daily at 00:00 UTC
+```
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2000&pause=600&color=E6EEF8&width=520&height=40&repeat=false&lines=%24+snake+--contributions" alt="section"/>
 
 <p align="center">
