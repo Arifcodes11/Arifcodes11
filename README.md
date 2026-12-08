@@ -21,13 +21,13 @@
 
 codeforge login: arif
 arif@codeforge:~$ neofetch
-  ╭──────────╮  arif@codeforge
-  │  < A/C > │  ──────────────
-  │ ──────── │  OS:           CodeForge OS (dystopian edition)
-  │  FORGE   │  Host:         Software Engineer (CSE, class of 2025)
-  ╰────┬─────╯  Kernel:       Java-Backend 1.0
-       │        Shell:        caffeine-zsh
-  ═════╧═════   Packages:     30 (/opt/stack)
+  .----------.  arif@codeforge
+  | < A/C >  |  ──────────────
+  | -------- |  OS:           CodeForge OS (dystopian edition)
+  |  FORGE   |  Host:         Software Engineer (CSE, class of 2025)
+  '----.-----'  Kernel:       Java-Backend 1.0
+       |        Shell:        caffeine-zsh
+  =====+=====   Packages:     30 (/opt/stack)
                 Terminal:     rooftop, sector 7
                 Uptime:       since the first Hello World
                 Surveillance: off
@@ -107,15 +107,11 @@ Connection to codeforge closed. End of transmission.
 
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=Arifcodes11&show_icons=true&rank_icon=github&hide_border=false&include_all_commits=false&count_private=false&bg_color=080C1C&title_color=FFFFFF&text_color=96AAC8&icon_color=50F0FF&ring_color=FFFFFF&border_color=1F2E55" height="190" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Arifcodes11&layout=compact&langs_count=8&hide_border=false&bg_color=080C1C&title_color=FFFFFF&text_color=96AAC8&border_color=1F2E55" height="190" alt="Most Used Languages"/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Arifcodes11&layout=compact&langs_count=8&hide=html,css,shell,dockerfile&hide_border=false&bg_color=080C1C&title_color=FFFFFF&text_color=96AAC8&border_color=1F2E55" height="190" alt="Most Used Languages"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Arifcodes11&hide_border=false&background=080C1C&border=1F2E55&stroke=1F2E55&ring=FFFFFF&fire=E6EEF8&currStreakNum=FFFFFF&sideNums=96AAC8&currStreakLabel=E6EEF8&sideLabels=96AAC8&dates=6B7FA3" alt="GitHub Streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Arifcodes11&bg_color=080C1C&color=FFFFFF&line=50F0FF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true&radius=10&height=300&custom_title=Contribution%20Activity" alt="Activity Graph"/>
 </p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2000&pause=600&color=E6EEF8&width=520&height=40&repeat=false&lines=%24+snake+--contributions" alt="section"/>
