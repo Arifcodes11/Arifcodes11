@@ -7,25 +7,27 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1000&color=50F0FF&center=true&vCenter=true&width=760&height=34&lines=Full+Stack+AI+Developer;Final-Year+Computer+Science+Engineering+Student;Building+scalable+applications;Coding+while+the+UFOs+watch" alt="Roles"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1000&color=50F0FF&center=true&vCenter=true&width=760&height=34&lines=Software+Engineer;Java+Backend+Developer;Spring+Boot+%7C+Microservices+%7C+Kafka;Coding+while+the+UFOs+watch" alt="Roles"/>
 </p>
 
 ```console
-[  OK  ] Mounted /opt/stack ........ 21 packages
-[  OK  ] Started coding.service
+[  OK  ] Mounted /opt/stack ........ 30 packages
+[  OK  ] Started jvm.service
+[  OK  ] Started spring-boot.service
+[  OK  ] Started kafka-consumer.service
 [  OK  ] Started ufo-watch.service
 [ SKIP ] surveillance.service ...... disabled by user
-[  OK  ] Reached target Full-Stack-AI
+[  OK  ] Reached target Java-Backend
 
 codeforge login: arif
 arif@codeforge:~$ neofetch
   ╭──────────╮  arif@codeforge
   │  < A/C > │  ──────────────
   │ ──────── │  OS:           CodeForge OS (dystopian edition)
-  │  FORGE   │  Host:         Final-Year CSE Student
-  ╰────┬─────╯  Kernel:       Full-Stack-AI 1.0
+  │  FORGE   │  Host:         Software Engineer (CSE, class of 2025)
+  ╰────┬─────╯  Kernel:       Java-Backend 1.0
        │        Shell:        caffeine-zsh
-  ═════╧═════   Packages:     21 (/opt/stack)
+  ═════╧═════   Packages:     30 (/opt/stack)
                 Terminal:     rooftop, sector 7
                 Uptime:       since the first Hello World
                 Surveillance: off
@@ -44,39 +46,46 @@ arif@codeforge:~$ echo "MOHAMMED ARIF" | xxd -b
 arif@codeforge:~$ cat /etc/arif/about.conf
 [identity]
 name         = Mohammed Arif
-role         = Full Stack AI Developer
-status       = Final-year Computer Science Engineering student
+role         = Software Engineer | Java Backend Developer
+degree       = Computer Science Engineering (graduated 2025)
 
 [mission]
-build        = scalable applications
-explore      = advanced technologies
+build        = scalable backend systems
+ship         = REST APIs and microservices
+secure       = Spring Security
+test         = JUnit + Mockito
 environment  = sky full of drones
 surveillance = off
 ```
 
 ```console
-arif@codeforge:~$ echo "FULL STACK AI DEV" | xxd -b
-00000000: 01000110 01010101 01001100 01001100 00100000 01010011 FULL S
-00000006: 01010100 01000001 01000011 01001011 00100000 01000001 TACK A
-0000000c: 01001001 00100000 01000100 01000101 01010110 00001010 I DEV.
+arif@codeforge:~$ echo "JAVA BACKEND DEV" | xxd -b
+00000000: 01001010 01000001 01010110 01000001 00100000 01000010 JAVA B
+00000006: 01000001 01000011 01001011 01000101 01001110 01000100 ACKEND
+0000000c: 00100000 01000100 01000101 01010110 00001010           DEV.
 
 arif@codeforge:~$ tree /opt/stack -L 2
 /opt/stack
-├── lang/        java  js  ts  cpp  go  python  html  css
-├── backend/     nodejs  express  spring
-├── frontend/    react
-├── database/    mysql  mongodb  postgresql  redis
-├── devops/      docker  git  linux  aws
-└── hardware/    arduino
+├── core/          java  spring-mvc  spring-boot  spring-security
+├── architecture/  rest-apis  microservices
+├── messaging/     kafka
+├── cache/         redis
+├── database/      mysql  nosql
+├── cloud/         aws
+├── tooling/       maven  junit  mockito
+└── extras/        js  ts  nodejs  express  react  cpp  go  python
+                   html  css  postgresql  mongodb  docker  git  linux
+                   arduino
 
-6 directories, 21 packages
+8 directories, 30 packages
 ```
 
 ```console
-arif@codeforge:~$ systemctl status coding ufo-watch surveillance
-● coding.service        active (running)   builds scalable things
-● ufo-watch.service     active (running)   they are watching back
-○ surveillance.service  inactive (dead)    permission denied
+arif@codeforge:~$ systemctl status jvm kafka-consumer ufo-watch surveillance
+● jvm.service              active (running)   java, all day
+● kafka-consumer.service   active (running)   never misses an event
+● ufo-watch.service        active (running)   they are watching back
+○ surveillance.service     inactive (dead)    permission denied
 
 arif@codeforge:~$ crontab -l
 0 0 * * *  snake --contributions   # feeds the snake daily at 00:00 UTC
