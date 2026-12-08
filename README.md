@@ -107,7 +107,7 @@ Connection to codeforge closed. End of transmission.
 
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=Arifcodes11&show_icons=true&rank_icon=github&hide_border=false&include_all_commits=false&count_private=false&bg_color=080C1C&title_color=FFFFFF&text_color=96AAC8&icon_color=50F0FF&ring_color=FFFFFF&border_color=1F2E55" height="190" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Arifcodes11&layout=compact&langs_count=8&hide=html,css,shell,dockerfile&hide_border=false&bg_color=080C1C&title_color=FFFFFF&text_color=96AAC8&border_color=1F2E55" height="190" alt="Most Used Languages"/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Arifcodes11&layout=compact&langs_count=12&hide_border=false&bg_color=080C1C&title_color=FFFFFF&text_color=96AAC8&border_color=1F2E55" alt="Most Used Languages"/>
 </p>
 
 <p align="center">
