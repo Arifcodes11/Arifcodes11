@@ -11,12 +11,37 @@
 </p>
 
 ```console
-arif@dystopia:~$ echo "MOHAMMED ARIF" | xxd -b
+[  OK  ] Mounted /opt/stack ........ 21 packages
+[  OK  ] Started coding.service
+[  OK  ] Started ufo-watch.service
+[ SKIP ] surveillance.service ...... disabled by user
+[  OK  ] Reached target Full-Stack-AI
+
+codeforge login: arif
+arif@codeforge:~$ neofetch
+  ╭──────────╮  arif@codeforge
+  │  < A/C > │  ──────────────
+  │ ──────── │  OS:           CodeForge OS (dystopian edition)
+  │  FORGE   │  Host:         Final-Year CSE Student
+  ╰────┬─────╯  Kernel:       Full-Stack-AI 1.0
+       │        Shell:        caffeine-zsh
+  ═════╧═════   Packages:     21 (/opt/stack)
+                Terminal:     rooftop, sector 7
+                Uptime:       since the first Hello World
+                Surveillance: off
+```
+
+```console
+arif@codeforge:~$ echo "CODEFORGE" | xxd -b
+00000000: 01000011 01001111 01000100 01000101 01000110 01001111 CODEFO
+00000006: 01010010 01000111 01000101 00001010                   RGE.
+
+arif@codeforge:~$ echo "MOHAMMED ARIF" | xxd -b
 00000000: 01001101 01001111 01001000 01000001 01001101 01001101 MOHAMM
 00000006: 01000101 01000100 00100000 01000001 01010010 01001001 ED ARI
 0000000c: 01000110 00001010                                     F.
 
-arif@dystopia:~$ cat /etc/arif/about.conf
+arif@codeforge:~$ cat /etc/arif/about.conf
 [identity]
 name         = Mohammed Arif
 role         = Full Stack AI Developer
@@ -27,17 +52,15 @@ build        = scalable applications
 explore      = advanced technologies
 environment  = sky full of drones
 surveillance = off
-
-arif@dystopia:~$ _
 ```
 
 ```console
-arif@dystopia:~$ echo "FULL STACK AI DEV" | xxd -b
+arif@codeforge:~$ echo "FULL STACK AI DEV" | xxd -b
 00000000: 01000110 01010101 01001100 01001100 00100000 01010011 FULL S
 00000006: 01010100 01000001 01000011 01001011 00100000 01000001 TACK A
 0000000c: 01001001 00100000 01000100 01000101 01010110 00001010 I DEV.
 
-arif@dystopia:~$ tree /opt/stack -L 2
+arif@codeforge:~$ tree /opt/stack -L 2
 /opt/stack
 ├── lang/        java  js  ts  cpp  go  python  html  css
 ├── backend/     nodejs  express  spring
@@ -47,18 +70,28 @@ arif@dystopia:~$ tree /opt/stack -L 2
 └── hardware/    arduino
 
 6 directories, 21 packages
-
-arif@dystopia:~$ _
 ```
 
 ```console
-arif@dystopia:~$ curl -s https://arifcodes11.github.io | head -n 1
+arif@codeforge:~$ systemctl status coding ufo-watch surveillance
+● coding.service        active (running)   builds scalable things
+● ufo-watch.service     active (running)   they are watching back
+○ surveillance.service  inactive (dead)    permission denied
+
+arif@codeforge:~$ crontab -l
+0 0 * * *  snake --contributions   # feeds the snake daily at 00:00 UTC
+```
+
+```console
+arif@codeforge:~$ curl -s https://arifcodes11.github.io | head -n 1
 <!-- transmission open: @Arifcodes -->
-arif@dystopia:~$ _
+
+arif@codeforge:~$ logout
+Connection to codeforge closed. End of transmission.
 ```
 
 <p align="right">
-  <a href="https://arifcodes11.github.io"><b>&gt; ssh @Arifcodes</b></a>
+  <a href="https://arifcodes11.github.io"><b>&gt; ssh arif@codeforge</b></a>
 </p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2000&pause=600&color=E6EEF8&width=420&height=40&repeat=false&lines=%24+.%2Fmission_stats" alt="section"/>
