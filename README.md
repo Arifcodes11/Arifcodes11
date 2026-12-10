@@ -16,7 +16,7 @@
 </p>
 
 ```console
-[  OK  ] Mounted /opt/stack ........ 30 packagess
+[  OK  ] Mounted /opt/stack ........ 30 packages
 [  OK  ] Started jvm.service
 [  OK  ] Started spring-boot.service
 [  OK  ] Started kafka-consumer.service
@@ -101,12 +101,12 @@ arif@codeforge:~$ systemctl status jvm kafka-consumer ufo-watch surveillance
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2000&pause=600&color=E6EEF8&width=420&height=40&repeat=false&lines=%24+.%2Fmission_stats" alt="section"/>
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Arifcodes11&show_icons=true&rank_icon=github&hide_border=false&include_all_commits=false&count_private=false&bg_color=080C1C&title_color=FFFFFF&text_color=96AAC8&icon_color=50F0FF&ring_color=FFFFFF&border_color=1F2E55" height="190" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Arifcodes11&layout=compact&langs_count=12&hide_border=false&bg_color=080C1C&title_color=FFFFFF&text_color=96AAC8&border_color=1F2E55" alt="Most Used Languages"/>
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" height="195" alt="GitHub Stats"/>
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/langs.svg" height="195" alt="Most Used Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Arifcodes11&hide_border=false&background=080C1C&border=1F2E55&stroke=1F2E55&ring=FFFFFF&fire=E6EEF8&currStreakNum=FFFFFF&sideNums=96AAC8&currStreakLabel=E6EEF8&sideLabels=96AAC8&dates=6B7FA3" alt="GitHub Streak"/>
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/streak.svg" alt="GitHub Streak"/>
 </p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2000&pause=600&color=E6EEF8&width=520&height=40&repeat=false&lines=%24+snake+--contributions" alt="section"/>
