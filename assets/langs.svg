@@ -5,39 +5,39 @@
 <text x="25" y="35" font-size="17" font-weight="700" fill="#FFFFFF">Most Used Languages</text>
 <clipPath id="bar"><rect x="25" y="50" width="250" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="25.00" y="50" width="155.31" height="8" fill="#3178c6"/>
-<rect x="180.31" y="50" width="47.01" height="8" fill="#b07219"/>
-<rect x="227.31" y="50" width="22.58" height="8" fill="#f1e05a"/>
-<rect x="249.89" y="50" width="10.55" height="8" fill="#e34c26"/>
-<rect x="260.45" y="50" width="7.29" height="8" fill="#3572A5"/>
-<rect x="267.74" y="50" width="6.70" height="8" fill="#663399"/>
-<rect x="274.44" y="50" width="0.47" height="8" fill="#89e051"/>
-<rect x="274.90" y="50" width="0.10" height="8" fill="#384d54"/>
+<rect x="25.00" y="50" width="162.03" height="8" fill="#3178c6"/>
+<rect x="187.03" y="50" width="36.23" height="8" fill="#b07219"/>
+<rect x="223.25" y="50" width="20.17" height="8" fill="#f34b7d"/>
+<rect x="243.42" y="50" width="13.86" height="8" fill="#f1e05a"/>
+<rect x="257.28" y="50" width="6.38" height="8" fill="#e34c26"/>
+<rect x="263.66" y="50" width="6.31" height="8" fill="#3572A5"/>
+<rect x="269.97" y="50" width="4.75" height="8" fill="#663399"/>
+<rect x="274.72" y="50" width="0.28" height="8" fill="#89e051"/>
 </g>
 <circle cx="30" cy="81" r="5" fill="#3178c6"/>
 <text x="41" y="85" font-size="11" fill="#96AAC8">TypeScript</text>
-<text x="143" y="85" font-size="11" text-anchor="end" fill="#6B7FA3">62.1%</text>
+<text x="143" y="85" font-size="11" text-anchor="end" fill="#6B7FA3">64.8%</text>
 <circle cx="160" cy="81" r="5" fill="#b07219"/>
 <text x="171" y="85" font-size="11" fill="#96AAC8">Java</text>
-<text x="273" y="85" font-size="11" text-anchor="end" fill="#6B7FA3">18.8%</text>
-<circle cx="30" cy="105" r="5" fill="#f1e05a"/>
-<text x="41" y="109" font-size="11" fill="#96AAC8">JavaScript</text>
-<text x="143" y="109" font-size="11" text-anchor="end" fill="#6B7FA3">9.0%</text>
-<circle cx="160" cy="105" r="5" fill="#e34c26"/>
-<text x="171" y="109" font-size="11" fill="#96AAC8">HTML</text>
-<text x="273" y="109" font-size="11" text-anchor="end" fill="#6B7FA3">4.2%</text>
-<circle cx="30" cy="129" r="5" fill="#3572A5"/>
-<text x="41" y="133" font-size="11" fill="#96AAC8">Python</text>
-<text x="143" y="133" font-size="11" text-anchor="end" fill="#6B7FA3">2.9%</text>
-<circle cx="160" cy="129" r="5" fill="#663399"/>
-<text x="171" y="133" font-size="11" fill="#96AAC8">CSS</text>
-<text x="273" y="133" font-size="11" text-anchor="end" fill="#6B7FA3">2.7%</text>
-<circle cx="30" cy="153" r="5" fill="#89e051"/>
-<text x="41" y="157" font-size="11" fill="#96AAC8">Shell</text>
-<text x="143" y="157" font-size="11" text-anchor="end" fill="#6B7FA3">0.2%</text>
-<circle cx="160" cy="153" r="5" fill="#384d54"/>
-<text x="171" y="157" font-size="11" fill="#96AAC8">Dockerfile</text>
-<text x="273" y="157" font-size="11" text-anchor="end" fill="#6B7FA3">0.0%</text>
-<text x="288" y="186" font-size="9" text-anchor="end" fill="#6B7FA3">updated 2026-12-10 04:36 UTC</text>
+<text x="273" y="85" font-size="11" text-anchor="end" fill="#6B7FA3">14.5%</text>
+<circle cx="30" cy="105" r="5" fill="#f34b7d"/>
+<text x="41" y="109" font-size="11" fill="#96AAC8">C++</text>
+<text x="143" y="109" font-size="11" text-anchor="end" fill="#6B7FA3">8.1%</text>
+<circle cx="160" cy="105" r="5" fill="#f1e05a"/>
+<text x="171" y="109" font-size="11" fill="#96AAC8">JavaScript</text>
+<text x="273" y="109" font-size="11" text-anchor="end" fill="#6B7FA3">5.5%</text>
+<circle cx="30" cy="129" r="5" fill="#e34c26"/>
+<text x="41" y="133" font-size="11" fill="#96AAC8">HTML</text>
+<text x="143" y="133" font-size="11" text-anchor="end" fill="#6B7FA3">2.6%</text>
+<circle cx="160" cy="129" r="5" fill="#3572A5"/>
+<text x="171" y="133" font-size="11" fill="#96AAC8">Python</text>
+<text x="273" y="133" font-size="11" text-anchor="end" fill="#6B7FA3">2.5%</text>
+<circle cx="30" cy="153" r="5" fill="#663399"/>
+<text x="41" y="157" font-size="11" fill="#96AAC8">CSS</text>
+<text x="143" y="157" font-size="11" text-anchor="end" fill="#6B7FA3">1.9%</text>
+<circle cx="160" cy="153" r="5" fill="#89e051"/>
+<text x="171" y="157" font-size="11" fill="#96AAC8">Shell</text>
+<text x="273" y="157" font-size="11" text-anchor="end" fill="#6B7FA3">0.1%</text>
+<text x="288" y="186" font-size="9" text-anchor="end" fill="#6B7FA3">updated 2026-12-10 04:53 UTC</text>
 </g>
 </svg>
