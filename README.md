@@ -16,7 +16,7 @@
 </p>
 
 ```console
-[  OK  ] Mounted /opt/stack ........ 30 packages
+[  OK  ] Mounted /opt/stack ........ 30 packagess
 [  OK  ] Started jvm.service
 [  OK  ] Started spring-boot.service
 [  OK  ] Started kafka-consumer.service
