@@ -7,42 +7,10 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1000&color=50F0FF&center=true&vCenter=true&width=760&height=34&lines=Software+Engineer;Java+Backend+Developer;Spring+Boot+%7C+Microservices+%7C+Kafka;Coding+while+the+UFOs+watch" alt="Roles"/>
-</p>
-
-<p align="center">
-  <b>Java</b> · <b>Spring Boot</b> · Spring MVC · Spring Security · REST APIs · Microservices<br/>
-  <b>Kafka</b> · <b>Redis</b> · MySQL · NoSQL · <b>AWS</b> · Maven · JUnit · Mockito
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1000&color=50F0FF&center=true&vCenter=true&width=760&height=34&lines=Software+Engineer;Java+Backend+Developer;Spring+Boot+%7C+Microservices+%7C+Kafka" alt="Roles"/>
 </p>
 
 ```console
-[  OK  ] Mounted /opt/stack ........ 30 packages
-[  OK  ] Started jvm.service
-[  OK  ] Started spring-boot.service
-[  OK  ] Started kafka-consumer.service
-[  OK  ] Started ufo-watch.service
-[ SKIP ] surveillance.service ...... disabled by user
-[  OK  ] Reached target Java-Backend
-
-codeforge login: arif
-arif@codeforge:~$ neofetch
-  .----------.  arif@codeforge
-  | < A/C >  |  ──────────────
-  | -------- |  OS:           CodeForge OS (dystopian edition)
-  |  FORGE   |  Host:         CSE graduate, class of 2025
-  '----.-----'  Kernel:       Java-Backend 1.0
-       |        Shell:        caffeine-zsh
-  =====+=====   Packages:     30 (/opt/stack)
-                Terminal:     rooftop, sector 7
-                Uptime:       since the first Hello World
-```
-
-```console
-arif@codeforge:~$ echo "MOHAMMED ARIF" | xxd -b
-00000000: 01001101 01001111 01001000 01000001 01001101 01001101 MOHAMM
-00000006: 01000101 01000100 00100000 01000001 01010010 01001001 ED ARI
-0000000c: 01000110 00001010                                     F.
-
 arif@codeforge:~$ cat /etc/arif/about.conf
 [identity]
 name         = Mohammed Arif
@@ -54,18 +22,9 @@ build        = scalable backend systems
 ship         = REST APIs and microservices
 secure       = Spring Security
 test         = JUnit + Mockito
-environment  = sky full of drones
 ```
 
-<details>
-<summary><code>arif@codeforge:~$ tree /opt/stack</code> &nbsp;— full stack (click to open)</summary>
-
 ```console
-arif@codeforge:~$ echo "JAVA BACKEND DEV" | xxd -b
-00000000: 01001010 01000001 01010110 01000001 00100000 01000010 JAVA B
-00000006: 01000001 01000011 01001011 01000101 01001110 01000100 ACKEND
-0000000c: 00100000 01000100 01000101 01010110 00001010           DEV.
-
 arif@codeforge:~$ tree /opt/stack -L 2
 /opt/stack
 ├── core/          java  spring-mvc  spring-boot  spring-security
@@ -74,31 +33,10 @@ arif@codeforge:~$ tree /opt/stack -L 2
 ├── cache/         redis
 ├── database/      mysql  nosql
 ├── cloud/         aws
-├── os/            kali  ubuntu  debian  rhel  windows  macos
 ├── tooling/       maven  junit  mockito
 └── extras/        js  ts  nodejs  express  react  cpp  go  python
                    html  css  postgresql  mongodb  docker  git  linux
-                   arduino
-
-9 directories, 36 files
 ```
-
-</details>
-
-<details>
-<summary><code>arif@codeforge:~$ systemctl status</code> &nbsp;— services (click to open)</summary>
-
-```console
-arif@codeforge:~$ systemctl status jvm kafka-consumer ufo-watch surveillance
-● jvm.service              active (running)   java, all day
-● kafka-consumer.service   active (running)   never misses an event
-● ufo-watch.service        active (running)   they are watching back
-○ surveillance.service     inactive (dead)    permission denied
-```
-
-</details>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2000&pause=600&color=E6EEF8&width=420&height=40&repeat=false&lines=%24+.%2Fmission_stats" alt="section"/>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" height="195" alt="GitHub Stats"/>
@@ -109,16 +47,9 @@ arif@codeforge:~$ systemctl status jvm kafka-consumer ufo-watch surveillance
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/streak.svg" alt="GitHub Streak"/>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2000&pause=600&color=E6EEF8&width=520&height=40&repeat=false&lines=%24+snake+--contributions" alt="section"/>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/output/github-snake-dark.svg" alt="GitHub Contribution Snake"/>
 </p>
-
-```console
-arif@codeforge:~$ logout
-Connection to codeforge closed. End of transmission.
-```
 
 <p align="right">
   <a href="https://arifcodes11.github.io"><b>&gt; ssh arif@codeforge</b></a>
