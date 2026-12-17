@@ -38,9 +38,9 @@ arif@codeforge:~$ tree /opt/stack -L 2
                    html  css  postgresql  mongodb  docker  git  linux
 ```
 
-## 🚀 Featured Project — ParkPulse
+## 🚀 Featured Project — Bayzo
 
-**[ParkPulse — Park before you arrive](https://parkpulse-seven.vercel.app)** · smart parking reservation for Bengaluru, live in production
+**[Bayzo — Park before you arrive](https://parkpulse-seven.vercel.app)** · smart parking reservation for Bengaluru, live in production
 
 Search parking decks, see a **live slot map**, hold a bay for 5 minutes, book it, and roll in with a **QR parking pass**. Built to solve a real concurrency problem — two drivers, one bay, same second — with transactional booking, Redis holds and Kafka events.
 
@@ -48,7 +48,7 @@ Search parking decks, see a **live slot map**, hold a bay for 5 minutes, book it
 - **Frontend:** React · TypeScript · hand-written CSS design system
 - **Deployed free:** Vercel + Render + Neon + Upstash + Aiven
 
-[🌐 Live Demo](https://parkpulse-seven.vercel.app) · [💻 Source Code](https://github.com/Arifcodes11/parkpulse) · [⚙️ API Health](https://parkpulse-api-p78b.onrender.com/api/health)
+[🌐 Live Demo](https://parkpulse-seven.vercel.app) · [💻 Source Code](https://github.com/Arifcodes11/bayzo) · [⚙️ API Health](https://Bayzo-api-p78b.onrender.com/api/health)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" height="195" alt="GitHub Stats"/>
