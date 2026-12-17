@@ -40,7 +40,7 @@ arif@codeforge:~$ tree /opt/stack -L 2
 
 ## 🚀 Featured Project — Bayzo
 
-**[Bayzo — Park before you arrive](https://bayzo-seven.vercel.app)** · smart parking reservation for Bengaluru, live in production
+**[Bayzo — Park before you arrive](https://bayzo.vercel.app)** · smart parking reservation for Bengaluru, live in production
 
 Search parking decks, see a **live slot map**, hold a bay for 5 minutes, book it, and roll in with a **QR parking pass**. Built to solve a real concurrency problem — two drivers, one bay, same second — with transactional booking, Redis holds and Kafka events.
 
@@ -48,7 +48,7 @@ Search parking decks, see a **live slot map**, hold a bay for 5 minutes, book it
 - **Frontend:** React · TypeScript · hand-written CSS design system
 - **Deployed free:** Vercel + Render + Neon + Upstash + Aiven
 
-[🌐 Live Demo](https://bayzo-seven.vercel.app) · [💻 Source Code](https://github.com/Arifcodes11/bayzo) · [⚙️ API Health](https://bayzo-api.onrender.com/api/health)
+[🌐 Live Demo](https://bayzo.vercel.app) · [💻 Source Code](https://github.com/Arifcodes11/bayzo) · [⚙️ API Health](https://bayzo-api.onrender.com/api/health)
 
 
 ## 🚀 Featured Project — TaskFlow Pro
