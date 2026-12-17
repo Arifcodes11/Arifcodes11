@@ -40,7 +40,7 @@ arif@codeforge:~$ tree /opt/stack -L 2
 
 ## 🚀 Featured Project — Bayzo
 
-**[Bayzo — Park before you arrive](https://parkpulse-seven.vercel.app)** · smart parking reservation for Bengaluru, live in production
+**[Bayzo — Park before you arrive](https://bayzo-seven.vercel.app)** · smart parking reservation for Bengaluru, live in production
 
 Search parking decks, see a **live slot map**, hold a bay for 5 minutes, book it, and roll in with a **QR parking pass**. Built to solve a real concurrency problem — two drivers, one bay, same second — with transactional booking, Redis holds and Kafka events.
 
@@ -48,7 +48,20 @@ Search parking decks, see a **live slot map**, hold a bay for 5 minutes, book it
 - **Frontend:** React · TypeScript · hand-written CSS design system
 - **Deployed free:** Vercel + Render + Neon + Upstash + Aiven
 
-[🌐 Live Demo](https://parkpulse-seven.vercel.app) · [💻 Source Code](https://github.com/Arifcodes11/bayzo) · [⚙️ API Health](https://Bayzo-api-p78b.onrender.com/api/health)
+[🌐 Live Demo](https://bayzo-seven.vercel.app) · [💻 Source Code](https://github.com/Arifcodes11/bayzo) · [⚙️ API Health](https://bayzo-api.onrender.com/api/health)
+
+
+## 🚀 Featured Project — TaskFlow Pro
+
+**[TaskFlow Pro — Work, beautifully in flow](https://taskflow-pro-blush.vercel.app)** · multi-tenant project management SaaS (mini Jira/Linear), live in production
+
+Companies create **workspaces**, invite members with **Admin / Manager / Member** roles, and manage projects and issues on a live Kanban board — with a hard guarantee that **one company's data never leaks to another**, proven by tests.
+
+- **Backend:** Java 21 (virtual threads) + Java 8 rules + Java 11 notify modules · Spring Boot 3 · JWT with **refresh-token rotation** · PostgreSQL · Redis cache · WebSocket live updates · email outbox queue · optimistic locking
+- **Frontend:** React 19 · TypeScript · drag-and-drop board · dark/light themes · instant demo mode
+- **Deployed free:** Vercel + Render + Neon + Upstash
+
+[🌐 Live Demo](https://taskflow-pro-blush.vercel.app) · [💻 Source Code](https://github.com/Arifcodes11/taskflow-pro) · [📖 API Docs](https://taskflow-pro-api-hr1a.onrender.com/swagger-ui.html)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" height="195" alt="GitHub Stats"/>
