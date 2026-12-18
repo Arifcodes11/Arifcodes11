@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/dystopian_coder.gif" alt="Coder on a rooftop in a dystopian city with UFOs" width="620">
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/header.svg" alt="Mohammed Arif — Java Backend Developer · Spring Boot · Microservices · Kafka" width="100%"/>
 </p>
 
 <p align="center">
