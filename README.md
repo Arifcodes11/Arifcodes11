@@ -38,22 +38,17 @@ arif@codeforge:~$ tree /opt/stack -L 2
                    html  css  postgresql  mongodb  docker  git  linux
 ```
 
-## 🚀 Main Projects
+## 🛸 Live Deployments
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://bayzo.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/bayzo.svg" alt="Bayzo — smart parking for Bengaluru" width="100%"/></a>
-<p align="center"><b><a href="https://bayzo.vercel.app">🌐 Live Demo</a></b> · <b><a href="https://github.com/Arifcodes11/bayzo">💻 Source Code</a></b> · <a href="https://bayzo-api.onrender.com/api/health">⚙️ API Health</a></p>
-<p align="center">Smart parking reservation for Bengaluru — live slot map, 5-minute bay holds, QR parking pass. Transactional booking, Redis holds, Kafka events.<br/><b>Java 17 · Spring Boot 3 · Spring Security + JWT · PostgreSQL · Redis · Kafka · React · TypeScript</b></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://gettaskflowpro.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/taskflow-pro.svg" alt="TaskFlow Pro — multi-tenant project management SaaS" width="100%"/></a>
-<p align="center"><b><a href="https://gettaskflowpro.vercel.app">🌐 Live Demo</a></b> · <b><a href="https://github.com/Arifcodes11/taskflow-pro">💻 Source Code</a></b> · <a href="https://taskflow-pro-api-hr1a.onrender.com/swagger-ui.html">📖 API Docs</a></p>
-<p align="center">Multi-tenant project management SaaS — workspaces, Admin / Manager / Member roles, live Kanban board, strict tenant data isolation.<br/><b>Java 21 · Spring Boot 3 · JWT refresh rotation · PostgreSQL · Redis · WebSocket · React 19 · TypeScript</b></p>
-</td>
-</tr>
-</table>
+> Two flagship products, running in production. Click a banner to open it live.
+
+<a href="https://bayzo.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/bayzo-wide.svg" alt="Bayzo — smart parking for Bengaluru, live" width="100%"/></a>
+
+<p align="center"><b><a href="https://bayzo.vercel.app">🌐 bayzo.vercel.app</a></b> · <b><a href="https://github.com/Arifcodes11/bayzo">💻 Source Code</a></b> · <a href="https://bayzo-api.onrender.com/api/health">⚙️ API Health</a></p>
+
+<a href="https://gettaskflowpro.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/taskflow-wide.svg" alt="TaskFlow Pro — multi-tenant project management SaaS, live" width="100%"/></a>
+
+<p align="center"><b><a href="https://gettaskflowpro.vercel.app">🌐 gettaskflowpro.vercel.app</a></b> · <b><a href="https://github.com/Arifcodes11/taskflow-pro">💻 Source Code</a></b> · <a href="https://taskflow-pro-api-hr1a.onrender.com/swagger-ui.html">📖 API Docs</a></p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" height="195" alt="GitHub Stats"/>

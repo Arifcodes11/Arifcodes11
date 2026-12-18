@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="TaskFlow Pro — live deployment">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#160a18"/><stop offset="1" stop-color="#2a1224"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#fb7185" stop-opacity=".28"/><stop offset="1" stop-color="#fb7185" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fb7185" opacity=".15"/></pattern>
+<clipPath id="card"><rect width="1200" height="280" rx="22"/></clipPath>
+<style>text{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}.mono{font-family:'JetBrains Mono','Fira Code',Consolas,monospace}
+.flow{stroke-dasharray:9 9;animation:dash 1.4s linear infinite}@keyframes dash{to{stroke-dashoffset:-36}}
+.pulse{animation:pulse 2.2s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
+.floaty{animation:floaty 4.5s ease-in-out infinite}@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.shine{animation:shine 4.6s ease-in-out infinite}@keyframes shine{0%{transform:translateX(-1300px) skewX(-18deg)}55%,100%{transform:translateX(1300px) skewX(-18deg)}}
+.ring{transform-origin:64px 52px;animation:ring 2.4s ease-out infinite}@keyframes ring{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+.scan{animation:scan 5s linear infinite}@keyframes scan{0%{transform:translateY(-30px)}100%{transform:translateY(310px)}}</style>
+</defs>
+<rect width="1200" height="280" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="280" rx="22" fill="url(#dots)"/>
+<circle cx="1020" cy="30" r="230" fill="url(#glow)"/>
+<rect x="1" y="1" width="1198" height="278" rx="21" fill="none" stroke="#fb7185" stroke-opacity=".5" stroke-width="2"/>
+<g clip-path="url(#card)">
+<rect class="shine" x="300" y="-20" width="220" height="320" fill="url(#shine)"/>
+<rect class="scan" x="0" y="0" width="1200" height="2" fill="#fb7185" opacity=".35"/>
+</g>
+<text x="1128" y="92" text-anchor="end" font-size="64" font-weight="800" fill="#fb7185" opacity=".14" class="mono">02</text>
+<circle cx="64" cy="52" r="8" fill="none" stroke="#34d399" stroke-width="2" class="ring"/>
+<circle cx="64" cy="52" r="6" fill="#34d399" class="pulse"/>
+<text x="80" y="58" font-size="14" font-weight="800" letter-spacing="2" fill="#34d399">LIVE DEPLOYMENT</text>
+<text x="640" y="58" text-anchor="end" font-size="13" font-weight="700" letter-spacing="1.6" fill="#8b9bb4">2026 · INDEPENDENT</text>
+<text x="54" y="122" font-size="52" font-weight="800" fill="#f8fafc">TaskFlow Pro</text>
+<text x="56" y="156" font-size="19" fill="#c3d0e4">Work, beautifully in flow — multi-tenant SaaS</text>
+<text x="56" y="184" font-size="16" fill="#8fa3bf">Workspaces · Admin/Manager/Member · live Kanban</text>
+<g class="floaty"><g><rect x="716" y="54" width="140" height="176" rx="16" fill="#1c1220" stroke="#4a2b3d" stroke-width="2"/><text x="786" y="84" text-anchor="middle" font-size="14" font-weight="800" letter-spacing="2" fill="#fb7185">TO DO</text><rect x="730" y="98" width="112" height="34" rx="9" fill="#2b1830" stroke="#5b3350"/><circle cx="746" cy="115" r="5" fill="#fb7185" class="pulse" style="animation-delay:0.0s"/><rect x="760" y="110" width="58" height="9" rx="4.5" fill="#8a6b7d"/><rect x="730" y="142" width="112" height="34" rx="9" fill="#2b1830" stroke="#5b3350"/><circle cx="746" cy="159" r="5" fill="#fb7185" class="pulse" style="animation-delay:0.3s"/><rect x="760" y="154" width="58" height="9" rx="4.5" fill="#8a6b7d"/><rect x="730" y="186" width="112" height="34" rx="9" fill="#2b1830" stroke="#5b3350"/><circle cx="746" cy="203" r="5" fill="#fb7185" class="pulse" style="animation-delay:0.6s"/><rect x="760" y="198" width="58" height="9" rx="4.5" fill="#8a6b7d"/><rect x="874" y="54" width="140" height="176" rx="16" fill="#1c1220" stroke="#4a2b3d" stroke-width="2"/><text x="944" y="84" text-anchor="middle" font-size="14" font-weight="800" letter-spacing="2" fill="#fb7185">DOING</text><rect x="888" y="98" width="112" height="34" rx="9" fill="#2b1830" stroke="#5b3350"/><circle cx="904" cy="115" r="5" fill="#fb7185" class="pulse" style="animation-delay:0.3s"/><rect x="918" y="110" width="58" height="9" rx="4.5" fill="#8a6b7d"/><rect x="888" y="142" width="112" height="34" rx="9" fill="#2b1830" stroke="#5b3350"/><circle cx="904" cy="159" r="5" fill="#fb7185" class="pulse" style="animation-delay:0.6s"/><rect x="918" y="154" width="58" height="9" rx="4.5" fill="#8a6b7d"/><rect x="1032" y="54" width="140" height="176" rx="16" fill="#1c1220" stroke="#4a2b3d" stroke-width="2"/><text x="1102" y="84" text-anchor="middle" font-size="14" font-weight="800" letter-spacing="2" fill="#fb7185">DONE</text><rect x="1046" y="98" width="112" height="34" rx="9" fill="#2b1830" stroke="#5b3350"/><circle cx="1062" cy="115" r="5" fill="#fb7185" class="pulse" style="animation-delay:0.6s"/><rect x="1076" y="110" width="58" height="9" rx="4.5" fill="#8a6b7d"/><rect x="1046" y="142" width="112" height="34" rx="9" fill="#2b1830" stroke="#5b3350"/><circle cx="1062" cy="159" r="5" fill="#fb7185" class="pulse" style="animation-delay:0.9s"/><rect x="1076" y="154" width="58" height="9" rx="4.5" fill="#8a6b7d"/><rect x="1046" y="186" width="112" height="34" rx="9" fill="#2b1830" stroke="#5b3350"/><circle cx="1062" cy="203" r="5" fill="#fb7185" class="pulse" style="animation-delay:1.2s"/><rect x="1076" y="198" width="58" height="9" rx="4.5" fill="#8a6b7d"/><text x="716" y="256" font-size="14" class="mono" fill="#7d8db0">workspaces · RBAC · live board</text></g></g>
+<g font-size="13" font-weight="700">
+<rect x="56" y="214" width="81" height="32" rx="16" fill="#ffffff" fill-opacity=".06" stroke="#fb7185" stroke-opacity=".55"/>
+<text x="96" y="235" text-anchor="middle" fill="#dbe6f4">Java 21</text>
+<rect x="147" y="214" width="112" height="32" rx="16" fill="#ffffff" fill-opacity=".06" stroke="#fb7185" stroke-opacity=".55"/>
+<text x="202" y="235" text-anchor="middle" fill="#dbe6f4">Spring Boot</text>
+<rect x="268" y="214" width="96" height="32" rx="16" fill="#ffffff" fill-opacity=".06" stroke="#fb7185" stroke-opacity=".55"/>
+<text x="316" y="235" text-anchor="middle" fill="#dbe6f4">WebSocket</text>
+<rect x="375" y="214" width="49" height="32" rx="16" fill="#ffffff" fill-opacity=".06" stroke="#fb7185" stroke-opacity=".55"/>
+<text x="399" y="235" text-anchor="middle" fill="#dbe6f4">JWT</text>
+<rect x="434" y="214" width="88" height="32" rx="16" fill="#ffffff" fill-opacity=".06" stroke="#fb7185" stroke-opacity=".55"/>
+<text x="478" y="235" text-anchor="middle" fill="#dbe6f4">React 19</text>
+</g>
+</svg>
