@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/header.svg" alt="Mohammed Arif — Java Backend Developer · Spring Boot · Microservices · Kafka" width="100%"/>
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/dystopian_coder.gif" alt="Coder on a rooftop in a dystopian city with UFOs" width="780">
 </p>
 
 <p align="center">
@@ -129,4 +129,4 @@ Academic and individual projects, with live demos and source code, are showcased
   <a href="https://github.com/Arifcodes11?tab=repositories"><b>📦 All Repositories</b></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/footer.svg" width="100%" alt="Let's build something scalable — © 2026 Mohammed Arif"/>
+<img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/dystopian_footer.svg" width="100%" alt="End of transmission footer"/>
