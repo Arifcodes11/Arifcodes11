@@ -87,6 +87,6 @@ text{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
 <rect x="960" y="220" width="100" height="32" rx="16" fill="#2a0f16" stroke="#e11d48"/><text x="1010" y="241" fill="#fda4af">Redis</text>
 <rect x="1090" y="220" width="100" height="32" rx="16" fill="#0a2138" stroke="#2563eb"/><text x="1140" y="241" fill="#93c5fd">Postgres</text>
 </g>
-<text x="978" y="276" text-anchor="middle" font-size="12" class="mono" fill="#64748b">8 products live · Bengaluru, India</text>
+<text x="978" y="276" text-anchor="middle" font-size="12" class="mono" fill="#64748b">3 flagship products · Bengaluru, India</text>
 </g>
 </svg>

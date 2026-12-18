@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Bengaluru-India-34d399?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bengaluru, India"/>
 </p>
 
-I'm a **Java Backend Developer** who designs scalable REST APIs and microservices with **Spring Boot, Kafka and Redis** — and ships them as live products with React frontends. Every project below is deployed and clickable, not just code in a repo.
+I'm a **Java Backend Developer** who designs scalable REST APIs and microservices with **Spring Boot, Kafka and Redis** — and ships them as live products with React frontends. My main products below are deployed and clickable, not just code in a repo.
 
 ```console
 arif@codeforge:~$ cat /etc/arif/about.conf
@@ -76,9 +76,9 @@ test         = JUnit + Mockito
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </p>
 
-## 🚀 Live Products
+## 🚀 Main Projects
 
-> **7 live + 1 prototype** — click any card to open the product. Source code for every project is public.
+> My flagship independent products — live in production. Everything else lives in my [repositories](https://github.com/Arifcodes11?tab=repositories) and [portfolio](https://arifcodes11.vercel.app).
 
 <table>
 <tr>
@@ -96,29 +96,14 @@ test         = JUnit + Mockito
 <a href="https://meetzo.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/meetzo.svg" alt="Meetzo — AI meeting assistant" width="100%"/></a>
 <p align="center"><b><a href="https://meetzo.vercel.app">🌐 Live Demo</a></b> · <b><a href="https://github.com/Arifcodes11/meetzo">💻 Source Code</a></b></p>
 </td>
-<td width="50%" valign="top">
-<a href="https://getdevledger.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/devledger.svg" alt="DevLedger — Hacker News 2.0 with AI search" width="100%"/></a>
-<p align="center"><b><a href="https://getdevledger.vercel.app">🌐 Live Demo</a></b> · <b><a href="https://github.com/Arifcodes11/devledger-web">💻 Web</a></b> · <b><a href="https://github.com/Arifcodes11/devledger-api">⚙️ API</a></b></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://getmindos.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/mindos.svg" alt="MindOS — AI second brain" width="100%"/></a>
-<p align="center"><b><a href="https://getmindos.vercel.app">🌐 Live Demo</a></b> · <b><a href="https://github.com/Arifcodes11/mindos">💻 Source Code</a></b></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://getaegisvision.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/aegis-vision.svg" alt="Aegis Vision — privacy-first surveillance ops" width="100%"/></a>
-<p align="center"><b><a href="https://getaegisvision.vercel.app">🌐 Live Demo</a></b> · <b><a href="https://github.com/Arifcodes11/aegis-vision">💻 Source Code</a></b></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://cocosmart-kappa.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/cocosmart.svg" alt="CocoSmart — edge-AI coconut monitoring prototype" width="100%"/></a>
-<p align="center"><b><a href="https://cocosmart-kappa.vercel.app">🌴 Prototype Demo</a></b> · <b><a href="https://github.com/Arifcodes11/Sustainable-Coconut-Cultivation-with-edge-computing-and--data-analytics">💻 Source Code</a></b></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://tomato-disease-detection-roan.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/tomato.svg" alt="Tomato Disease Detection — in-browser leaf diagnosis" width="100%"/></a>
-<p align="center"><b><a href="https://tomato-disease-detection-roan.vercel.app">🌐 Live Demo</a></b> · <b><a href="https://github.com/Arifcodes11/Tomato-Plant-Leaf-Disease-Detection-using-Machine-learning">💻 Source Code</a></b></p>
+<td width="50%" valign="middle" align="center">
+
+### 📦 More on my portfolio
+
+Academic and individual projects, with live demos and source code, are showcased on my portfolio site.
+
+**[🌐 arifcodes11.vercel.app](https://arifcodes11.vercel.app)** · **[📦 All Repositories](https://github.com/Arifcodes11?tab=repositories)**
+
 </td>
 </tr>
 </table>
