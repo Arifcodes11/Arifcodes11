@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Mohammed Arif — Java Backend Developer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#040814"/><stop offset=".55" stop-color="#0a1430"/><stop offset="1" stop-color="#06202e"/>
+</linearGradient>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#a5f3fc"/><stop offset="1" stop-color="#38bdf8"/>
+</linearGradient>
+<radialGradient id="orb1"><stop offset="0" stop-color="#0ea5e9" stop-opacity=".45"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+<radialGradient id="orb2"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".4"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#38bdf8" opacity=".16"/></pattern>
+<style>
+text{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+.mono{font-family:'JetBrains Mono','Fira Code',Consolas,monospace}
+.flow{stroke-dasharray:6 7;animation:dash 1.6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-26}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+</style>
+</defs>
+<rect width="1200" height="340" rx="26" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="26" fill="url(#dots)"/>
+<circle cx="1050" cy="30" r="230" fill="url(#orb1)"/>
+<circle cx="120" cy="350" r="210" fill="url(#orb2)"/>
+<rect x="1" y="1" width="1198" height="338" rx="25" fill="none" stroke="#1e3a5f" stroke-width="2"/>
+
+<!-- left: identity -->
+<g>
+<rect x="56" y="44" width="252" height="30" rx="15" fill="#0ea5e9" opacity=".14"/>
+<rect x="56" y="44" width="252" height="30" rx="15" fill="none" stroke="#0ea5e9" stroke-opacity=".55"/>
+<circle cx="76" cy="59" r="5" fill="#34d399" class="pulse"/>
+<text x="90" y="64" font-size="13" font-weight="700" letter-spacing="2.2" fill="#7dd3fc">JAVA BACKEND DEVELOPER</text>
+<text x="54" y="140" font-size="63" font-weight="800" fill="url(#name)">Mohammed Arif</text>
+<text x="56" y="182" font-size="24" font-weight="600" fill="#e2e8f0">Spring Boot <tspan fill="#38bdf8">·</tspan> Microservices <tspan fill="#38bdf8">·</tspan> Kafka</text>
+<text x="56" y="216" font-size="17" fill="#94a3b8">I build scalable REST APIs — and ship live products end to end.</text>
+<text x="56" y="244" font-size="15" class="mono" fill="#64748b">arif@codeforge:~$ ./ship --production<tspan fill="#38bdf8" class="blink"> ▋</tspan></text>
+</g>
+
+<!-- skill chips -->
+<g font-size="13.5" font-weight="600">
+<rect x="56" y="272" width="59" height="32" rx="16" fill="#0f1e3d" stroke="#23406e"/>
+<circle cx="72" cy="288" r="4" fill="#f59e0b"/>
+<text x="83" y="293" fill="#cbd5e1">Java</text>
+<rect x="125" y="272" width="116" height="32" rx="16" fill="#0f1e3d" stroke="#23406e"/>
+<circle cx="141" cy="288" r="4" fill="#34d399"/>
+<text x="152" y="293" fill="#cbd5e1">Spring Boot</text>
+<rect x="251" y="272" width="67" height="32" rx="16" fill="#0f1e3d" stroke="#23406e"/>
+<circle cx="267" cy="288" r="4" fill="#e2e8f0"/>
+<text x="278" y="293" fill="#cbd5e1">Kafka</text>
+<rect x="328" y="272" width="67" height="32" rx="16" fill="#0f1e3d" stroke="#23406e"/>
+<circle cx="344" cy="288" r="4" fill="#f87171"/>
+<text x="355" y="293" fill="#cbd5e1">Redis</text>
+<rect x="405" y="272" width="108" height="32" rx="16" fill="#0f1e3d" stroke="#23406e"/>
+<circle cx="421" cy="288" r="4" fill="#60a5fa"/>
+<text x="432" y="293" fill="#cbd5e1">PostgreSQL</text>
+<rect x="523" y="272" width="67" height="32" rx="16" fill="#0f1e3d" stroke="#23406e"/>
+<circle cx="539" cy="288" r="4" fill="#22d3ee"/>
+<text x="550" y="293" fill="#cbd5e1">React</text>
+<rect x="600" y="272" width="51" height="32" rx="16" fill="#0f1e3d" stroke="#23406e"/>
+<circle cx="616" cy="288" r="4" fill="#fbbf24"/>
+<text x="627" y="293" fill="#cbd5e1">AWS</text>
+</g>
+
+<!-- right: microservices architecture diagram -->
+<g class="float">
+<rect x="812" y="52" width="332" height="236" rx="18" fill="#081226" fill-opacity=".82" stroke="#1d3a63"/>
+<text x="836" y="84" font-size="12" font-weight="700" letter-spacing="2.4" fill="#38bdf8" class="mono">&gt;_ SYSTEM.LIVE</text>
+<circle cx="1108" cy="79" r="5" fill="#34d399" class="pulse"/>
+<!-- gateway -->
+<rect x="946" y="98" width="128" height="34" rx="9" fill="#0c2a4a" stroke="#0ea5e9"/>
+<text x="1010" y="120" text-anchor="middle" font-size="13.5" font-weight="700" fill="#bae6fd">API Gateway</text>
+<!-- connectors -->
+<path d="M1010 132 V150 M880 150 H1140 M880 150 V166 M1010 150 V166 M1140 150 V166" fill="none" stroke="#38bdf8" stroke-width="2" class="flow"/>
+<!-- services -->
+<g font-size="12.5" font-weight="700" text-anchor="middle">
+<rect x="830" y="166" width="100" height="36" rx="9" fill="#10203f" stroke="#2b4a7d"/><text x="880" y="189" fill="#e2e8f0">Auth</text>
+<rect x="960" y="166" width="100" height="36" rx="9" fill="#10203f" stroke="#2b4a7d"/><text x="1010" y="189" fill="#e2e8f0">Booking</text>
+<rect x="1090" y="166" width="100" height="36" rx="9" fill="#10203f" stroke="#2b4a7d"/><text x="1140" y="189" fill="#e2e8f0">Notify</text>
+</g>
+<path d="M880 202 V220 M1010 202 V220 M1140 202 V220" fill="none" stroke="#8b5cf6" stroke-width="2" class="flow"/>
+<g font-size="12" font-weight="700" text-anchor="middle">
+<rect x="830" y="220" width="100" height="32" rx="16" fill="#1b1035" stroke="#7c3aed"/><text x="880" y="241" fill="#c4b5fd">Kafka</text>
+<rect x="960" y="220" width="100" height="32" rx="16" fill="#2a0f16" stroke="#e11d48"/><text x="1010" y="241" fill="#fda4af">Redis</text>
+<rect x="1090" y="220" width="100" height="32" rx="16" fill="#0a2138" stroke="#2563eb"/><text x="1140" y="241" fill="#93c5fd">Postgres</text>
+</g>
+<text x="978" y="276" text-anchor="middle" font-size="12" class="mono" fill="#64748b">8 products live · Bengaluru, India</text>
+</g>
+</svg>

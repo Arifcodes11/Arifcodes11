@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="Aegis Vision">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04141f"/><stop offset="1" stop-color="#08293d"/></linearGradient>
+<style>text{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+.flow{stroke-dasharray:6 7;animation:dash 1.6s linear infinite}@keyframes dash{to{stroke-dashoffset:-26}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}</style>
+</defs>
+<rect width="600" height="340" rx="24" fill="url(#bg)"/>
+<rect x="1" y="1" width="598" height="338" rx="23" fill="none" stroke="#22d3ee" stroke-opacity=".45" stroke-width="2"/>
+<rect x="0" y="0" width="7" height="340" fill="#22d3ee"/>
+<circle cx="560" cy="16" r="120" fill="#22d3ee" opacity=".07"/>
+<g>
+<circle cx="44" cy="46" r="6" fill="#34d399" class="pulse"/>
+<text x="58" y="52" font-size="13" font-weight="800" letter-spacing="1.6" fill="#34d399">LIVE</text>
+<text x="560" y="52" text-anchor="end" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#8b9bb4">ACADEMIC · 2024</text>
+</g>
+<text x="34" y="104" font-size="34" font-weight="800" fill="#f8fafc">Aegis Vision</text>
+<text x="34" y="136" font-size="16.5" fill="#aebdd2">Privacy-first surveillance ops —</text>
+<text x="34" y="160" font-size="16.5" fill="#aebdd2">crowd heatmaps &amp; incident flow</text>
+<g><rect x="340" y="110" width="102" height="68" rx="10" fill="#071a26" stroke="#17455c"/><circle cx="354" cy="124" r="4" fill="#f87171" class="pulse"/><rect x="452" y="110" width="102" height="68" rx="10" fill="#071a26" stroke="#17455c"/><circle cx="466" cy="124" r="4" fill="#f87171" class="pulse"/><rect x="340" y="188" width="102" height="68" rx="10" fill="#071a26" stroke="#17455c"/><circle cx="354" cy="202" r="4" fill="#f87171" class="pulse"/><rect x="452" y="188" width="102" height="68" rx="10" fill="#071a26" stroke="#17455c"/><circle cx="466" cy="202" r="4" fill="#f87171" class="pulse"/><circle cx="392" cy="140" r="17" fill="#f59e0b" opacity=".28"/><circle cx="392" cy="140" r="9" fill="#ef4444" opacity=".5"/><circle cx="512" cy="132" r="17" fill="#f59e0b" opacity=".28"/><circle cx="512" cy="132" r="9" fill="#ef4444" opacity=".5"/><circle cx="396" cy="224" r="17" fill="#f59e0b" opacity=".28"/><circle cx="396" cy="224" r="9" fill="#ef4444" opacity=".5"/><circle cx="500" cy="220" r="17" fill="#f59e0b" opacity=".28"/><circle cx="500" cy="220" r="9" fill="#ef4444" opacity=".5"/><path d="M452 150 l26 10 v20 c0 18 -12 28 -26 34 c-14 -6 -26 -16 -26 -34 v-20 z" fill="#0a2a3d" stroke="#22d3ee" stroke-width="2.5"/><path d="M440 182 l9 9 l17 -18" fill="none" stroke="#22d3ee" stroke-width="3.5" stroke-linecap="round"/></g>
+<g font-size="12.5" font-weight="700">
+<rect x="34" y="282" width="98" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="#22d3ee" stroke-opacity=".55"/>
+<text x="83" y="302" text-anchor="middle" fill="#dbe6f4">JavaScript</text>
+<rect x="141" y="282" width="135" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="#22d3ee" stroke-opacity=".55"/>
+<text x="208" y="302" text-anchor="middle" fill="#dbe6f4">Computer Vision</text>
+<rect x="285" y="282" width="76" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="#22d3ee" stroke-opacity=".55"/>
+<text x="323" y="302" text-anchor="middle" fill="#dbe6f4">Privacy</text>
+</g>
+</svg>

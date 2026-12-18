@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="CocoSmart">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1a0c"/><stop offset="1" stop-color="#17351a"/></linearGradient>
+<style>text{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+.flow{stroke-dasharray:6 7;animation:dash 1.6s linear infinite}@keyframes dash{to{stroke-dashoffset:-26}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}</style>
+</defs>
+<rect width="600" height="340" rx="24" fill="url(#bg)"/>
+<rect x="1" y="1" width="598" height="338" rx="23" fill="none" stroke="#fbbf24" stroke-opacity=".45" stroke-width="2"/>
+<rect x="0" y="0" width="7" height="340" fill="#fbbf24"/>
+<circle cx="560" cy="16" r="120" fill="#fbbf24" opacity=".07"/>
+<g>
+<circle cx="44" cy="46" r="6" fill="#fbbf24" class="pulse"/>
+<text x="58" y="52" font-size="13" font-weight="800" letter-spacing="1.6" fill="#fbbf24">PROTOTYPE</text>
+<text x="560" y="52" text-anchor="end" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#8b9bb4">ACADEMIC · 2024–25</text>
+</g>
+<text x="34" y="104" font-size="34" font-weight="800" fill="#f8fafc">CocoSmart</text>
+<text x="34" y="136" font-size="16.5" fill="#aebdd2">Edge-AI coconut monitoring on</text>
+<text x="34" y="160" font-size="16.5" fill="#aebdd2">Jetson Nano — offline, no cloud</text>
+<g><path d="M326 252 q120 -26 248 0 v14 h-248 z" fill="#12351f"/><path d="M380 252 q6 -48 2 -96" fill="none" stroke="#8a6b45" stroke-width="6" stroke-linecap="round"/><path d="M382 156 q-38 -16 -65 10" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round"/><path d="M382 156 q-20 -30 -34 -4" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round"/><path d="M382 156 q4 -34 7 -8" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round"/><path d="M382 156 q28 -26 48 0" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round"/><path d="M382 156 q42 -8 71 18" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round"/><circle cx="376" cy="164" r="7" fill="#fbbf24"/><circle cx="390" cy="166" r="6" fill="#a3e635"/><path d="M452 252 q6 -61 2 -122" fill="none" stroke="#8a6b45" stroke-width="6" stroke-linecap="round"/><path d="M454 130 q-38 -16 -65 10" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round"/><path d="M454 130 q-20 -30 -34 -4" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round"/><path d="M454 130 q4 -34 7 -8" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round"/><path d="M454 130 q28 -26 48 0" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round"/><path d="M454 130 q42 -8 71 18" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round"/><circle cx="448" cy="138" r="7" fill="#fbbf24"/><circle cx="462" cy="140" r="6" fill="#a3e635"/><path d="M524 252 q6 -44 2 -88" fill="none" stroke="#8a6b45" stroke-width="6" stroke-linecap="round"/><path d="M526 164 q-38 -16 -65 10" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round"/><path d="M526 164 q-20 -30 -34 -4" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round"/><path d="M526 164 q4 -34 7 -8" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round"/><path d="M526 164 q28 -26 48 0" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round"/><path d="M526 164 q42 -8 71 18" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round"/><circle cx="520" cy="172" r="7" fill="#fbbf24"/><circle cx="534" cy="174" r="6" fill="#a3e635"/><polygon points="452,96 404,196 500,196" fill="#fbbf24" opacity=".13"/><rect x="436" y="86" width="32" height="12" rx="6" fill="#e2e8f0"/><circle cx="452" cy="92" r="4" fill="#fbbf24"/><g stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"><line x1="424" y1="82" x2="442" y2="88"/><line x1="480" y1="82" x2="462" y2="88"/></g></g>
+<g font-size="12.5" font-weight="700">
+<rect x="34" y="282" width="54" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="#fbbf24" stroke-opacity=".55"/>
+<text x="61" y="302" text-anchor="middle" fill="#dbe6f4">YOLO</text>
+<rect x="97" y="282" width="105" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="#fbbf24" stroke-opacity=".55"/>
+<text x="149" y="302" text-anchor="middle" fill="#dbe6f4">MobileNetV2</text>
+<rect x="211" y="282" width="105" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="#fbbf24" stroke-opacity=".55"/>
+<text x="264" y="302" text-anchor="middle" fill="#dbe6f4">Jetson Nano</text>
+</g>
+</svg>

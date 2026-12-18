@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="DevLedger">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050f22"/><stop offset="1" stop-color="#0b1e40"/></linearGradient>
+<style>text{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+.flow{stroke-dasharray:6 7;animation:dash 1.6s linear infinite}@keyframes dash{to{stroke-dashoffset:-26}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}</style>
+</defs>
+<rect width="600" height="340" rx="24" fill="url(#bg)"/>
+<rect x="1" y="1" width="598" height="338" rx="23" fill="none" stroke="#38bdf8" stroke-opacity=".45" stroke-width="2"/>
+<rect x="0" y="0" width="7" height="340" fill="#38bdf8"/>
+<circle cx="560" cy="16" r="120" fill="#38bdf8" opacity=".07"/>
+<g>
+<circle cx="44" cy="46" r="6" fill="#34d399" class="pulse"/>
+<text x="58" y="52" font-size="13" font-weight="800" letter-spacing="1.6" fill="#34d399">LIVE</text>
+<text x="560" y="52" text-anchor="end" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#8b9bb4">ACADEMIC · SOLO · 2025</text>
+</g>
+<text x="34" y="104" font-size="34" font-weight="800" fill="#f8fafc">DevLedger</text>
+<text x="34" y="136" font-size="16.5" fill="#aebdd2">Hacker News 2.0 with natural-</text>
+<text x="34" y="160" font-size="16.5" fill="#aebdd2">language AI search &amp; ranking</text>
+<g><rect x="336" y="110" width="232" height="30" rx="9" fill="#0b1c38" stroke="#23406e"/><text x="352" y="130" font-size="13" font-weight="800" fill="#38bdf8">1.</text><path d="M378 129 l6 -9 l6 9 z" fill="#38bdf8"/><rect x="398" y="118" width="130" height="7" rx="3.5" fill="#7d94b8"/><rect x="398" y="129" width="84" height="5" rx="2.5" fill="#41597d"/><rect x="336" y="148" width="232" height="30" rx="9" fill="#0b1c38" stroke="#23406e"/><text x="352" y="168" font-size="13" font-weight="800" fill="#38bdf8">2.</text><path d="M378 167 l6 -9 l6 9 z" fill="#38bdf8"/><rect x="398" y="156" width="114" height="7" rx="3.5" fill="#7d94b8"/><rect x="398" y="167" width="75" height="5" rx="2.5" fill="#41597d"/><rect x="336" y="186" width="232" height="30" rx="9" fill="#0b1c38" stroke="#23406e"/><text x="352" y="206" font-size="13" font-weight="800" fill="#38bdf8">3.</text><path d="M378 205 l6 -9 l6 9 z" fill="#38bdf8"/><rect x="398" y="194" width="98" height="7" rx="3.5" fill="#7d94b8"/><rect x="398" y="205" width="66" height="5" rx="2.5" fill="#41597d"/><rect x="336" y="224" width="232" height="30" rx="9" fill="#0b1c38" stroke="#23406e"/><text x="352" y="244" font-size="13" font-weight="800" fill="#38bdf8">4.</text><path d="M378 243 l6 -9 l6 9 z" fill="#38bdf8"/><rect x="398" y="232" width="82" height="7" rx="3.5" fill="#7d94b8"/><rect x="398" y="243" width="57" height="5" rx="2.5" fill="#41597d"/></g>
+<g font-size="12.5" font-weight="700">
+<rect x="34" y="282" width="76" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="#38bdf8" stroke-opacity=".55"/>
+<text x="72" y="302" text-anchor="middle" fill="#dbe6f4">Next.js</text>
+<rect x="119" y="282" width="54" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="#38bdf8" stroke-opacity=".55"/>
+<text x="146" y="302" text-anchor="middle" fill="#dbe6f4">Hono</text>
+<rect x="181" y="282" width="68" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="#38bdf8" stroke-opacity=".55"/>
+<text x="216" y="302" text-anchor="middle" fill="#dbe6f4">Prisma</text>
+<rect x="259" y="282" width="98" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="#38bdf8" stroke-opacity=".55"/>
+<text x="308" y="302" text-anchor="middle" fill="#dbe6f4">PostgreSQL</text>
+</g>
+</svg>
