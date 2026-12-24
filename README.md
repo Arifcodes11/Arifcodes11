@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/dystopian_header_v2.webp" alt="Dystopian cyberpunk city with a coder on a rooftop and UFOs" width="100%">
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/dystopian_transition.gif" alt="Dystopian night world glitching into a sunrise reborn world - Arifcodes" width="780">
 </p>
 
 <p align="center">
