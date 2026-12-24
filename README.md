@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/dystopian_transition.gif" alt="Dystopian night world glitching into a sunrise reborn world - Arifcodes" width="780">
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/dystopian_coder.gif" alt="Coder on a rooftop in a dystopian city with UFOs" width="780">
 </p>
 
 <p align="center">
@@ -55,5 +55,5 @@ arif@codeforge:~$ tree /opt/stack -L 2
   <a href="https://arifcodes11.github.io"><b>&gt; ssh arif@codeforge</b></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/dystopian_footer_v2.webp" width="100%" alt="Dystopian cyberpunk city footer"/>
+<img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/dystopian_footer.svg" width="100%" alt="End of transmission footer"/>
  orginal
