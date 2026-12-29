@@ -57,7 +57,7 @@ arif@codeforge:~$ tree /opt/stack -L 2
 | **Aegis Vision** | Privacy-first surveillance ops — no biometric ID | [Live](https://getaegisvision.vercel.app) · [Code](https://github.com/Arifcodes11/aegis-vision) |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg"" height="195" alt="GitHub Stats"/>
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" height="195" alt="GitHub Stats"/>
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/langs.svg" height="195" alt="Most Used Languages"/>
 </p>
 
