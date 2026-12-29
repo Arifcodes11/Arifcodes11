@@ -38,33 +38,15 @@ arif@codeforge:~$ tree /opt/stack -L 2
                    html  css  postgresql  mongodb  docker  git  linux
 ```
 
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/system-map.svg" width="100%" alt="System map — FlowForge pentagon and MiniKV segment blocks connected to Bayzo, TaskFlow Pro, Ruko Saathi, Meetzo, MindOS, DevLedger, Aegis Vision, Tomato Disease and CocoSmart"/>
+</p>
 
-```text
-██████ ██      █████  ██   ██ ██████  █████  ██████   █████  ██████
-██     ██     ██   ██ ██   ██ ██     ██   ██ ██   ██ ██      ██
-█████  ██     ██   ██ ██ █ ██ █████  ██   ██ ██████  ██  ███ █████
-██     ██     ██   ██ ███████ ██     ██   ██ ██  ██  ██   ██ ██
-██     ██████  █████   ██ ██  ██      █████  ██   ██  █████  ██████
-```
-
-**Workflows that survive crashes.** Kill it mid-run, it resumes.
-
-[Live](https://flowforge-neon-tau.vercel.app) · [Manual](https://flowforge-neon-tau.vercel.app/manual) · [Code](https://github.com/Arifcodes11/flowforge-workflow-engine)
-
-```text
-██   ██ █████ ██   ██ █████ ██  ██ ██   ██
-███████   ██  ████  ██   ██  ██ ██  ██   ██
-██ █ ██   ██  ██ ██ ██   ██  ████   ██   ██
-██   ██   ██  ██  ████   ██  ██ ██   ██ ██
-██   ██ █████ ██   ██ █████ ██  ██   ███
-```
-
-**A key-value store that remembers.** `kill -9` loses nothing.
-
-[Live](https://minikv.vercel.app) · [Dashboard](https://minikv.vercel.app/dashboard) · [Code](https://github.com/Arifcodes11/minikv)
-
-</div>
+<p align="center">
+  <b>⬠ FlowForge</b> · <a href="https://flowforge-neon-tau.vercel.app">Live</a> · <a href="https://flowforge-neon-tau.vercel.app/manual">Manual</a> · <a href="https://github.com/Arifcodes11/flowforge-workflow-engine">Code</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <b>▰ MiniKV</b> · <a href="https://minikv.vercel.app">Live</a> · <a href="https://minikv.vercel.app/dashboard">Dashboard</a> · <a href="https://github.com/Arifcodes11/minikv">Code</a>
+</p>
 
 <sub>**PRODUCTS**</sub> — [Bayzo](https://bayzo.vercel.app) smart parking, Bengaluru · [TaskFlow Pro](https://gettaskflowpro.vercel.app) multi-tenant SaaS · [Ruko Saathi](https://github.com/Arifcodes11/ruko-saathi) pauses OTP/UPI scams
 

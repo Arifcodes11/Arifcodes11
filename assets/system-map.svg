@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-label="System map of Arif projects: FlowForge and MiniKV connected to nine live systems">
+<defs>
+<radialGradient id="bg" cx="50%" cy="42%" r="80%">
+ <stop offset="0%" stop-color="#0b101d"/><stop offset="55%" stop-color="#070a12"/><stop offset="100%" stop-color="#04060b"/>
+</radialGradient>
+<radialGradient id="glowW" cx="50%" cy="50%" r="50%">
+ <stop offset="0%" stop-color="#ffffff" stop-opacity=".20"/><stop offset="60%" stop-color="#c9d4e8" stop-opacity=".07"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+ <stop offset="0%" stop-color="#ffb224" stop-opacity=".26"/><stop offset="60%" stop-color="#ffb224" stop-opacity=".08"/><stop offset="100%" stop-color="#ffb224" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="bus" gradientUnits="userSpaceOnUse" x1="441" y1="208" x2="759" y2="208">
+ <stop offset="0%" stop-color="#e8edf5"/><stop offset="50%" stop-color="#8b96ab"/><stop offset="100%" stop-color="#ffb224"/>
+</linearGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+ <circle cx="1.2" cy="1.2" r="1.2" fill="#ffffff" opacity=".055"/>
+</pattern>
+<style>
+ .mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+ .name{font-size:15px;font-weight:700;fill:#eef2f8}
+ .sub{font-size:11px;fill:#8b96ab}
+ .hub{font-size:27px;font-weight:800;letter-spacing:4px;fill:#ffffff}
+ .tag{font-size:12.5px;fill:#a7b1c4}
+ .kick{font-size:12px;letter-spacing:5px;fill:#7d879c}
+ .flow{stroke-dasharray:3 7;animation:dash 1.6s linear infinite}
+ @keyframes dash{to{stroke-dashoffset:-20}}
+ .pulse{animation:pulse 2.6s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+ @keyframes pulse{0%,100%{opacity:.25}50%{opacity:.9}}
+</style>
+</defs>
+<rect width="1200" height="460" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="460" rx="18" fill="url(#dots)"/>
+<rect x="1" y="1" width="1198" height="458" rx="17" fill="none" stroke="#232c40"/>
+<path d="M40 22 H22 V40" fill="none" stroke="#3a465f" stroke-width="1.6"/>
+<path d="M1160 22 H1178 V40" fill="none" stroke="#3a465f" stroke-width="1.6"/>
+<path d="M40 438 H22 V420" fill="none" stroke="#3a465f" stroke-width="1.6"/>
+<path d="M1160 438 H1178 V420" fill="none" stroke="#3a465f" stroke-width="1.6"/>
+<text x="46" y="50" class="mono kick">SYSTEM MAP</text>
+<text x="1154" y="50" text-anchor="end" class="mono kick">11 SYSTEMS · ONLINE</text>
+<line x1="46" y1="64" x2="1154" y2="64" stroke="#1c2436"/>
+<circle cx="355" cy="208" r="150" fill="url(#glowW)"/>
+<circle cx="845" cy="208" r="150" fill="url(#glowA)"/>
+<line x1="355" y1="208" x2="78" y2="108" stroke="#2a3449" stroke-width="1.2" class="flow" opacity=".75"/>
+<line x1="355" y1="208" x2="64" y2="208" stroke="#2a3449" stroke-width="1.2" class="flow" opacity=".75"/>
+<line x1="355" y1="208" x2="78" y2="318" stroke="#2a3449" stroke-width="1.2" class="flow" opacity=".75"/>
+<line x1="355" y1="208" x2="520" y2="84" stroke="#2a3449" stroke-width="1.2" class="flow" opacity=".75"/>
+<line x1="845" y1="208" x2="682" y2="84" stroke="#2a3449" stroke-width="1.2" class="flow" opacity=".75"/>
+<line x1="355" y1="208" x2="600" y2="382" stroke="#2a3449" stroke-width="1.2" class="flow" opacity=".75"/>
+<line x1="845" y1="208" x2="600" y2="382" stroke="#2a3449" stroke-width="1.2" class="flow" opacity=".75"/>
+<line x1="845" y1="208" x2="1122" y2="108" stroke="#2a3449" stroke-width="1.2" class="flow" opacity=".75"/>
+<line x1="845" y1="208" x2="1136" y2="208" stroke="#2a3449" stroke-width="1.2" class="flow" opacity=".75"/>
+<line x1="845" y1="208" x2="1122" y2="318" stroke="#2a3449" stroke-width="1.2" class="flow" opacity=".75"/>
+<line x1="441" y1="208" x2="759" y2="208" stroke="#39465f" stroke-width="1.4"/>
+<line x1="441" y1="208" x2="759" y2="208" stroke="url(#bus)" stroke-width="2.4" stroke-dasharray="10 8"><animate attributeName="stroke-dashoffset" from="36" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<circle cx="600" cy="208" r="4" fill="#0b101d" stroke="#a7b1c4" stroke-width="1.5"/>
+<text x="600" y="192" text-anchor="middle" class="mono sub">kill -9 tested</text>
+<circle r="4.5" fill="#ffb224"><animateMotion dur="3.2s" repeatCount="indefinite" path="M441 208 L759 208"/></circle>
+<circle r="3.5" fill="#ffffff"><animateMotion dur="3.2s" begin="1.6s" repeatCount="indefinite" path="M759 208 L441 208"/></circle>
+<g><circle cx="355" cy="208" r="98" fill="none" stroke="#46536e" stroke-width="1" stroke-dasharray="2 9" opacity=".8"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 355 208" to="360 355 208" dur="46s" repeatCount="indefinite"/></g>
+<g><circle cx="845" cy="208" r="98" fill="none" stroke="#6e5520" stroke-width="1" stroke-dasharray="2 9" opacity=".8"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 845 208" to="360 845 208" dur="46s" repeatCount="indefinite"/></g>
+<polygon points="355.0,134.0 425.4,185.1 398.5,267.9 311.5,267.9 284.6,185.1" fill="#0d1322" fill-opacity=".88" stroke="#e8edf5" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="355.0,156.0 404.5,191.9 385.6,250.1 324.4,250.1 305.5,191.9" fill="none" stroke="#5b6a86" stroke-width="1.2" stroke-linejoin="round"/>
+<line x1="355.0" y1="134.0" x2="398.5" y2="267.9" stroke="#39465f" stroke-width="1"/>
+<line x1="425.4" y1="185.1" x2="311.5" y2="267.9" stroke="#39465f" stroke-width="1"/>
+<line x1="398.5" y1="267.9" x2="284.6" y2="185.1" stroke="#39465f" stroke-width="1"/>
+<line x1="311.5" y1="267.9" x2="355.0" y2="134.0" stroke="#39465f" stroke-width="1"/>
+<line x1="284.6" y1="185.1" x2="425.4" y2="185.1" stroke="#39465f" stroke-width="1"/>
+<circle cx="355.0" cy="134.0" r="5" fill="#0b101d" stroke="#ffffff" stroke-width="2"/>
+<circle cx="425.4" cy="185.1" r="5" fill="#0b101d" stroke="#ffffff" stroke-width="2"/>
+<circle cx="398.5" cy="267.9" r="5" fill="#0b101d" stroke="#ffffff" stroke-width="2"/>
+<circle cx="311.5" cy="267.9" r="5" fill="#0b101d" stroke="#ffffff" stroke-width="2"/>
+<circle cx="284.6" cy="185.1" r="5" fill="#0b101d" stroke="#ffffff" stroke-width="2"/>
+<circle cx="355" cy="208" r="7" fill="#ffffff"><animate attributeName="r" values="6;8.5;6" dur="2.6s" repeatCount="indefinite"/></circle>
+<rect x="775" y="144" width="140" height="24" rx="3" fill="#141a29" fill-opacity="0.92" stroke="#ffb224" stroke-width="1.8"/>
+<line x1="803" y1="148" x2="803" y2="163" stroke="#4d3d17" stroke-width="1.4"/>
+<line x1="831" y1="148" x2="831" y2="163" stroke="#4d3d17" stroke-width="1.4"/>
+<line x1="859" y1="148" x2="859" y2="163" stroke="#4d3d17" stroke-width="1.4"/>
+<line x1="887" y1="148" x2="887" y2="163" stroke="#4d3d17" stroke-width="1.4"/>
+<rect x="787" y="177" width="116" height="24" rx="3" fill="#ffb224" fill-opacity="1" stroke="#ffb224" stroke-width="1.8"/>
+<rect x="775" y="210" width="140" height="24" rx="3" fill="#141a29" fill-opacity="0.92" stroke="#ffb224" stroke-width="1.8"/>
+<line x1="803" y1="214" x2="803" y2="229" stroke="#4d3d17" stroke-width="1.4"/>
+<line x1="831" y1="214" x2="831" y2="229" stroke="#4d3d17" stroke-width="1.4"/>
+<line x1="859" y1="214" x2="859" y2="229" stroke="#4d3d17" stroke-width="1.4"/>
+<line x1="887" y1="214" x2="887" y2="229" stroke="#4d3d17" stroke-width="1.4"/>
+<rect x="799" y="243" width="92" height="24" rx="3" fill="#141a29" fill-opacity="0.92" stroke="#ffb224" stroke-width="1.8"/>
+<line x1="817" y1="247" x2="817" y2="262" stroke="#4d3d17" stroke-width="1.4"/>
+<line x1="836" y1="247" x2="836" y2="262" stroke="#4d3d17" stroke-width="1.4"/>
+<line x1="854" y1="247" x2="854" y2="262" stroke="#4d3d17" stroke-width="1.4"/>
+<line x1="873" y1="247" x2="873" y2="262" stroke="#4d3d17" stroke-width="1.4"/>
+<text x="845" y="193" text-anchor="middle" class="mono" font-size="12" font-weight="800" fill="#1a1200" letter-spacing="2">WAL · fsync</text>
+<text x="355" y="330" text-anchor="middle" class="mono hub">FLOWFORGE</text>
+<text x="355" y="354" text-anchor="middle" class="mono tag">workflows that survive crashes</text>
+<text x="845" y="330" text-anchor="middle" class="mono hub">MINIKV</text>
+<text x="845" y="354" text-anchor="middle" class="mono tag">a key-value store that remembers</text>
+<circle cx="78" cy="108" r="13" fill="none" stroke="#46536e" class="pulse"/>
+<circle cx="78" cy="108" r="5.5" fill="#0b101d" stroke="#dbe3f0" stroke-width="2"/>
+<text x="98" y="107" class="mono name">Bayzo</text><text x="98" y="124" class="mono sub">smart parking</text>
+<circle cx="64" cy="208" r="13" fill="none" stroke="#46536e" class="pulse"/>
+<circle cx="64" cy="208" r="5.5" fill="#0b101d" stroke="#dbe3f0" stroke-width="2"/>
+<text x="84" y="207" class="mono name">TaskFlow Pro</text><text x="84" y="224" class="mono sub">multi-tenant SaaS</text>
+<circle cx="78" cy="318" r="13" fill="none" stroke="#46536e" class="pulse"/>
+<circle cx="78" cy="318" r="5.5" fill="#0b101d" stroke="#dbe3f0" stroke-width="2"/>
+<text x="98" y="317" class="mono name">Ruko Saathi</text><text x="98" y="334" class="mono sub">scam shield</text>
+<circle cx="520" cy="84" r="13" fill="none" stroke="#46536e" class="pulse"/>
+<circle cx="520" cy="84" r="5.5" fill="#0b101d" stroke="#dbe3f0" stroke-width="2"/>
+<text x="520" y="114" text-anchor="middle" class="mono name">Meetzo</text><text x="520" y="131" text-anchor="middle" class="mono sub">AI meetings</text>
+<circle cx="682" cy="84" r="13" fill="none" stroke="#46536e" class="pulse"/>
+<circle cx="682" cy="84" r="5.5" fill="#0b101d" stroke="#dbe3f0" stroke-width="2"/>
+<text x="682" y="114" text-anchor="middle" class="mono name">DevLedger</text><text x="682" y="131" text-anchor="middle" class="mono sub">HN 2.0</text>
+<circle cx="600" cy="382" r="13" fill="none" stroke="#46536e" class="pulse"/>
+<circle cx="600" cy="382" r="5.5" fill="#0b101d" stroke="#dbe3f0" stroke-width="2"/>
+<text x="600" y="412" text-anchor="middle" class="mono name">MindOS</text><text x="600" y="429" text-anchor="middle" class="mono sub">second brain</text>
+<circle cx="1122" cy="108" r="13" fill="none" stroke="#46536e" class="pulse"/>
+<circle cx="1122" cy="108" r="5.5" fill="#0b101d" stroke="#dbe3f0" stroke-width="2"/>
+<text x="1102" y="107" text-anchor="end" class="mono name">Aegis Vision</text><text x="1102" y="124" text-anchor="end" class="mono sub">privacy-first ops</text>
+<circle cx="1136" cy="208" r="13" fill="none" stroke="#46536e" class="pulse"/>
+<circle cx="1136" cy="208" r="5.5" fill="#0b101d" stroke="#dbe3f0" stroke-width="2"/>
+<text x="1116" y="207" text-anchor="end" class="mono name">Tomato Disease</text><text x="1116" y="224" text-anchor="end" class="mono sub">edge AI diagnosis</text>
+<circle cx="1122" cy="318" r="13" fill="none" stroke="#46536e" class="pulse"/>
+<circle cx="1122" cy="318" r="5.5" fill="#0b101d" stroke="#dbe3f0" stroke-width="2"/>
+<text x="1102" y="317" text-anchor="end" class="mono name">CocoSmart</text><text x="1102" y="334" text-anchor="end" class="mono sub">coconut health</text>
+</svg>
