@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="Amoeba containing eleven projects">
+<defs>
+  <radialGradient id="fill" cx="42%" cy="38%" r="75%">
+    <stop offset="0%" stop-color="#171b26"/><stop offset="55%" stop-color="#0b0e16"/><stop offset="100%" stop-color="#05070d"/>
+  </radialGradient>
+  <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#f2f2f5"/><stop offset="55%" stop-color="#9aa0ad"/><stop offset="100%" stop-color="#ffb224"/>
+  </linearGradient>
+  <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <style>
+    .title{font:700 30px ui-monospace,Menlo,Consolas,monospace;fill:#f5f2ea;letter-spacing:5px}
+    .sub{font:500 14px ui-monospace,Menlo,Consolas,monospace;fill:#ffb224;letter-spacing:3px}
+    .name{font:700 23px ui-monospace,Menlo,Consolas,monospace;fill:#f5f2ea}
+    .desc{font:400 16px ui-monospace,Menlo,Consolas,monospace;fill:#aeb4c0}
+  </style>
+</defs>
+<rect width="1200" height="700" fill="#05070d"/>
+<!-- outer amoeba -->
+<path d="M 600.0 50.0 C 690.4 50.0, 800.3 50.8, 872.5 72.9 C 944.7 95.0, 984.3 136.3, 1033.0 182.5 C 1081.8 228.7, 1167.2 295.4, 1165.0 350.0 C 1162.8 404.6, 1067.9 466.0, 1020.0 510.0 C 972.1 554.0, 947.5 586.6, 877.5 614.1 C 807.5 641.6, 692.9 676.4, 600.0 675.0 C 507.1 673.6, 392.2 632.1, 320.0 605.5 C 247.8 578.8, 212.0 557.6, 167.0 515.0 C 122.0 472.4, 46.4 402.9, 50.0 350.0 C 53.6 297.1, 142.0 243.7, 188.6 197.5 C 235.3 151.3, 261.4 97.5, 330.0 72.9 C 398.6 48.3, 509.6 50.0, 600.0 50.0 Z" fill="url(#fill)" stroke="url(#stroke)" stroke-width="3" filter="url(#glow)">
+  <animate attributeName="d" values="M 600.0 50.0 C 690.4 50.0, 800.3 50.8, 872.5 72.9 C 944.7 95.0, 984.3 136.3, 1033.0 182.5 C 1081.8 228.7, 1167.2 295.4, 1165.0 350.0 C 1162.8 404.6, 1067.9 466.0, 1020.0 510.0 C 972.1 554.0, 947.5 586.6, 877.5 614.1 C 807.5 641.6, 692.9 676.4, 600.0 675.0 C 507.1 673.6, 392.2 632.1, 320.0 605.5 C 247.8 578.8, 212.0 557.6, 167.0 515.0 C 122.0 472.4, 46.4 402.9, 50.0 350.0 C 53.6 297.1, 142.0 243.7, 188.6 197.5 C 235.3 151.3, 261.4 97.5, 330.0 72.9 C 398.6 48.3, 509.6 50.0, 600.0 50.0 Z;M 600.0 25.0 C 680.4 25.7, 761.7 62.3, 842.5 90.2 C 923.3 118.1, 1042.1 149.2, 1085.0 192.5 C 1127.9 235.8, 1099.3 299.2, 1100.0 350.0 C 1100.7 400.8, 1131.8 450.6, 1089.3 497.5 C 1046.8 544.4, 926.6 605.2, 845.0 631.5 C 763.4 657.7, 680.4 655.7, 600.0 655.0 C 519.6 654.3, 443.3 652.1, 362.5 627.1 C 281.7 602.1, 157.9 551.2, 115.0 505.0 C 72.1 458.8, 104.3 402.9, 105.0 350.0 C 105.7 297.1, 76.9 231.5, 119.4 187.5 C 161.9 143.5, 279.9 112.9, 360.0 85.9 C 440.1 58.8, 519.6 24.3, 600.0 25.0 Z;M 600.0 40.0 C 687.5 39.3, 810.7 61.3, 880.0 85.9 C 949.3 110.4, 970.7 143.5, 1015.7 187.5 C 1060.7 231.5, 1151.4 297.9, 1150.0 350.0 C 1148.6 402.1, 1051.6 454.5, 1007.0 500.0 C 962.4 545.5, 950.3 597.8, 882.5 622.8 C 814.7 647.8, 692.5 647.8, 600.0 650.0 C 507.5 652.2, 396.8 660.4, 327.5 635.8 C 258.2 611.2, 233.1 550.1, 184.3 502.5 C 135.6 454.9, 38.6 402.1, 35.0 350.0 C 31.4 297.9, 109.3 233.3, 162.7 190.0 C 216.0 146.7, 282.1 115.2, 355.0 90.2 C 427.9 65.2, 512.5 40.7, 600.0 40.0 Z;M 600.0 50.0 C 690.4 50.0, 800.3 50.8, 872.5 72.9 C 944.7 95.0, 984.3 136.3, 1033.0 182.5 C 1081.8 228.7, 1167.2 295.4, 1165.0 350.0 C 1162.8 404.6, 1067.9 466.0, 1020.0 510.0 C 972.1 554.0, 947.5 586.6, 877.5 614.1 C 807.5 641.6, 692.9 676.4, 600.0 675.0 C 507.1 673.6, 392.2 632.1, 320.0 605.5 C 247.8 578.8, 212.0 557.6, 167.0 515.0 C 122.0 472.4, 46.4 402.9, 50.0 350.0 C 53.6 297.1, 142.0 243.7, 188.6 197.5 C 235.3 151.3, 261.4 97.5, 330.0 72.9 C 398.6 48.3, 509.6 50.0, 600.0 50.0 Z" dur="14s" repeatCount="indefinite"/>
+</path>
+<!-- inner membrane -->
+<g transform="translate(600 350) scale(0.93) translate(-600 -350)" opacity="0.55">
+<path d="M 600.0 25.0 C 680.4 25.7, 761.7 62.3, 842.5 90.2 C 923.3 118.1, 1042.1 149.2, 1085.0 192.5 C 1127.9 235.8, 1099.3 299.2, 1100.0 350.0 C 1100.7 400.8, 1131.8 450.6, 1089.3 497.5 C 1046.8 544.4, 926.6 605.2, 845.0 631.5 C 763.4 657.7, 680.4 655.7, 600.0 655.0 C 519.6 654.3, 443.3 652.1, 362.5 627.1 C 281.7 602.1, 157.9 551.2, 115.0 505.0 C 72.1 458.8, 104.3 402.9, 105.0 350.0 C 105.7 297.1, 76.9 231.5, 119.4 187.5 C 161.9 143.5, 279.9 112.9, 360.0 85.9 C 440.1 58.8, 519.6 24.3, 600.0 25.0 Z" fill="none" stroke="#ffb224" stroke-width="1.4" stroke-dasharray="3 9">
+  <animate attributeName="d" values="M 600.0 25.0 C 680.4 25.7, 761.7 62.3, 842.5 90.2 C 923.3 118.1, 1042.1 149.2, 1085.0 192.5 C 1127.9 235.8, 1099.3 299.2, 1100.0 350.0 C 1100.7 400.8, 1131.8 450.6, 1089.3 497.5 C 1046.8 544.4, 926.6 605.2, 845.0 631.5 C 763.4 657.7, 680.4 655.7, 600.0 655.0 C 519.6 654.3, 443.3 652.1, 362.5 627.1 C 281.7 602.1, 157.9 551.2, 115.0 505.0 C 72.1 458.8, 104.3 402.9, 105.0 350.0 C 105.7 297.1, 76.9 231.5, 119.4 187.5 C 161.9 143.5, 279.9 112.9, 360.0 85.9 C 440.1 58.8, 519.6 24.3, 600.0 25.0 Z;M 600.0 40.0 C 687.5 39.3, 810.7 61.3, 880.0 85.9 C 949.3 110.4, 970.7 143.5, 1015.7 187.5 C 1060.7 231.5, 1151.4 297.9, 1150.0 350.0 C 1148.6 402.1, 1051.6 454.5, 1007.0 500.0 C 962.4 545.5, 950.3 597.8, 882.5 622.8 C 814.7 647.8, 692.5 647.8, 600.0 650.0 C 507.5 652.2, 396.8 660.4, 327.5 635.8 C 258.2 611.2, 233.1 550.1, 184.3 502.5 C 135.6 454.9, 38.6 402.1, 35.0 350.0 C 31.4 297.9, 109.3 233.3, 162.7 190.0 C 216.0 146.7, 282.1 115.2, 355.0 90.2 C 427.9 65.2, 512.5 40.7, 600.0 40.0 Z;M 600.0 50.0 C 690.4 50.0, 800.3 50.8, 872.5 72.9 C 944.7 95.0, 984.3 136.3, 1033.0 182.5 C 1081.8 228.7, 1167.2 295.4, 1165.0 350.0 C 1162.8 404.6, 1067.9 466.0, 1020.0 510.0 C 972.1 554.0, 947.5 586.6, 877.5 614.1 C 807.5 641.6, 692.9 676.4, 600.0 675.0 C 507.1 673.6, 392.2 632.1, 320.0 605.5 C 247.8 578.8, 212.0 557.6, 167.0 515.0 C 122.0 472.4, 46.4 402.9, 50.0 350.0 C 53.6 297.1, 142.0 243.7, 188.6 197.5 C 235.3 151.3, 261.4 97.5, 330.0 72.9 C 398.6 48.3, 509.6 50.0, 600.0 50.0 Z;M 600.0 25.0 C 680.4 25.7, 761.7 62.3, 842.5 90.2 C 923.3 118.1, 1042.1 149.2, 1085.0 192.5 C 1127.9 235.8, 1099.3 299.2, 1100.0 350.0 C 1100.7 400.8, 1131.8 450.6, 1089.3 497.5 C 1046.8 544.4, 926.6 605.2, 845.0 631.5 C 763.4 657.7, 680.4 655.7, 600.0 655.0 C 519.6 654.3, 443.3 652.1, 362.5 627.1 C 281.7 602.1, 157.9 551.2, 115.0 505.0 C 72.1 458.8, 104.3 402.9, 105.0 350.0 C 105.7 297.1, 76.9 231.5, 119.4 187.5 C 161.9 143.5, 279.9 112.9, 360.0 85.9 C 440.1 58.8, 519.6 24.3, 600.0 25.0 Z" dur="11s" repeatCount="indefinite"/>
+  <animate attributeName="stroke-dashoffset" values="0;-120" dur="9s" repeatCount="indefinite"/>
+</path></g>
+<!-- organelles -->
+<g fill="#ffb224" opacity="0.5">
+<circle cx="180" cy="150" r="4"><animate attributeName="cy" values="150;132;150" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="1030" cy="190" r="5"><animate attributeName="cy" values="190;212;190" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="980" cy="520" r="4"><animate attributeName="cx" values="980;955;980" dur="8s" repeatCount="indefinite"/></circle>
+<circle cx="215" cy="525" r="5"><animate attributeName="cx" values="215;240;215" dur="7.5s" repeatCount="indefinite"/></circle>
+<circle cx="600" cy="92" r="3.5"><animate attributeName="cy" values="92;78;92" dur="5s" repeatCount="indefinite"/></circle>
+</g>
+<text x="600" y="112" text-anchor="middle" class="title">ELEVEN SYSTEMS</text>
+<text x="600" y="140" text-anchor="middle" class="sub">ONE LIVING CODEBASE · ALL EQUAL</text>
+
+  <circle cx="255" cy="183" r="6" fill="#e8e8ec"><animate attributeName="r" values="5;7.5;5" dur="2.40s" repeatCount="indefinite"/></circle>
+  <text x="277" y="190" class="name">FlowForge</text>
+  <text x="277" y="214" class="desc">workflows survive crashes</text>
+  <circle cx="255" cy="251" r="6" fill="#ffb224"><animate attributeName="r" values="5;7.5;5" dur="2.57s" repeatCount="indefinite"/></circle>
+  <text x="277" y="258" class="name">MiniKV</text>
+  <text x="277" y="282" class="desc">key-value store remembers</text>
+  <circle cx="255" cy="319" r="6" fill="#e8e8ec"><animate attributeName="r" values="5;7.5;5" dur="2.74s" repeatCount="indefinite"/></circle>
+  <text x="277" y="326" class="name">Bayzo</text>
+  <text x="277" y="350" class="desc">smart parking · Bengaluru</text>
+  <circle cx="255" cy="387" r="6" fill="#ffb224"><animate attributeName="r" values="5;7.5;5" dur="2.91s" repeatCount="indefinite"/></circle>
+  <text x="277" y="394" class="name">TaskFlow Pro</text>
+  <text x="277" y="418" class="desc">multi-tenant SaaS</text>
+  <circle cx="255" cy="455" r="6" fill="#e8e8ec"><animate attributeName="r" values="5;7.5;5" dur="3.08s" repeatCount="indefinite"/></circle>
+  <text x="277" y="462" class="name">Ruko Saathi</text>
+  <text x="277" y="486" class="desc">pauses OTP / UPI scams</text>
+  <circle cx="255" cy="523" r="6" fill="#ffb224"><animate attributeName="r" values="5;7.5;5" dur="3.25s" repeatCount="indefinite"/></circle>
+  <text x="277" y="530" class="name">Meetzo</text>
+  <text x="277" y="554" class="desc">AI meetings</text>
+  <circle cx="650" cy="217" r="6" fill="#e8e8ec"><animate attributeName="r" values="5;7.5;5" dur="3.42s" repeatCount="indefinite"/></circle>
+  <text x="672" y="224" class="name">MindOS</text>
+  <text x="672" y="248" class="desc">second brain</text>
+  <circle cx="650" cy="285" r="6" fill="#ffb224"><animate attributeName="r" values="5;7.5;5" dur="3.59s" repeatCount="indefinite"/></circle>
+  <text x="672" y="292" class="name">DevLedger</text>
+  <text x="672" y="316" class="desc">Hacker News 2.0</text>
+  <circle cx="650" cy="353" r="6" fill="#e8e8ec"><animate attributeName="r" values="5;7.5;5" dur="3.76s" repeatCount="indefinite"/></circle>
+  <text x="672" y="360" class="name">Aegis Vision</text>
+  <text x="672" y="384" class="desc">privacy-first surveillance</text>
+  <circle cx="650" cy="421" r="6" fill="#ffb224"><animate attributeName="r" values="5;7.5;5" dur="3.93s" repeatCount="indefinite"/></circle>
+  <text x="672" y="428" class="name">Tomato Disease</text>
+  <text x="672" y="452" class="desc">in-browser diagnosis</text>
+  <circle cx="650" cy="489" r="6" fill="#e8e8ec"><animate attributeName="r" values="5;7.5;5" dur="4.10s" repeatCount="indefinite"/></circle>
+  <text x="672" y="496" class="name">CocoSmart</text>
+  <text x="672" y="520" class="desc">coconut health · edge AI</text>
+</svg>

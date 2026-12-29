@@ -40,19 +40,30 @@ arif@codeforge:~$ tree /opt/stack -L 2
 
 ## Projects
 
-| Route | What it does | Links |
-|---|---|---|
-| `GET /flowforge` | workflows that survive crashes | [live](https://flowforge-neon-tau.vercel.app) · [code](https://github.com/Arifcodes11/flowforge-workflow-engine) |
-| `GET /minikv` | a key-value store that remembers | [live](https://minikv.vercel.app) · [code](https://github.com/Arifcodes11/minikv) |
-| `GET /bayzo` | smart parking for Bengaluru | [live](https://bayzo.vercel.app) · [code](https://github.com/Arifcodes11/bayzo) |
-| `GET /taskflow-pro` | multi-tenant task management SaaS | [live](https://gettaskflowpro.vercel.app) · [code](https://github.com/Arifcodes11/taskflow-pro) |
-| `GET /ruko-saathi` | pauses OTP/UPI scams, Hindi/Hinglish | [code](https://github.com/Arifcodes11/ruko-saathi) |
-| `GET /meetzo` | AI meetings with agents + summaries | [live](https://meetzo.vercel.app) · [code](https://github.com/Arifcodes11/meetzo) |
-| `GET /mindos` | AI second brain with citations | [live](https://getmindos.vercel.app) · [code](https://github.com/Arifcodes11/mindos) |
-| `GET /devledger` | Hacker News 2.0, AI search | [live](https://getdevledger.vercel.app) · [code](https://github.com/Arifcodes11/devledger-web) |
-| `GET /aegis-vision` | privacy-first surveillance ops | [live](https://getaegisvision.vercel.app) · [code](https://github.com/Arifcodes11/aegis-vision) |
-| `GET /tomato-disease` | diagnose leaf disease in-browser | [live](https://tomato-disease-detection-roan.vercel.app) · [code](https://github.com/Arifcodes11/Tomato-Plant-Leaf-Disease-Detection-using-Machine-learning) |
-| `GET /cocosmart` | coconut maturity + disease, edge AI | [live](https://cocosmart-kappa.vercel.app) · [code](https://github.com/Arifcodes11/Sustainable-Coconut-Cultivation-with-edge-computing-and--data-analytics) |
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/amoeba.svg" width="100%" alt="Animated amoeba containing eleven equal projects: FlowForge, MiniKV, Bayzo, TaskFlow Pro, Ruko Saathi, Meetzo, MindOS, DevLedger, Aegis Vision, Tomato Disease and CocoSmart"/>
+</p>
+
+<p align="center">
+  <a href="https://flowforge-neon-tau.vercel.app">FlowForge</a> · <a href="https://minikv.vercel.app">MiniKV</a> · <a href="https://bayzo.vercel.app">Bayzo</a> · <a href="https://gettaskflowpro.vercel.app">TaskFlow Pro</a> · <a href="https://github.com/Arifcodes11/ruko-saathi">Ruko Saathi</a> · <a href="https://meetzo.vercel.app">Meetzo</a><br>
+  <a href="https://getmindos.vercel.app">MindOS</a> · <a href="https://getdevledger.vercel.app">DevLedger</a> · <a href="https://getaegisvision.vercel.app">Aegis Vision</a> · <a href="https://tomato-disease-detection-roan.vercel.app">Tomato Disease</a> · <a href="https://cocosmart-kappa.vercel.app">CocoSmart</a>
+</p>
+
+<p align="center">
+  <sub>code:
+  <a href="https://github.com/Arifcodes11/flowforge-workflow-engine">flowforge</a> ·
+  <a href="https://github.com/Arifcodes11/minikv">minikv</a> ·
+  <a href="https://github.com/Arifcodes11/bayzo">bayzo</a> ·
+  <a href="https://github.com/Arifcodes11/taskflow-pro">taskflow-pro</a> ·
+  <a href="https://github.com/Arifcodes11/ruko-saathi">ruko-saathi</a> ·
+  <a href="https://github.com/Arifcodes11/meetzo">meetzo</a> ·
+  <a href="https://github.com/Arifcodes11/mindos">mindos</a> ·
+  <a href="https://github.com/Arifcodes11/devledger-web">devledger</a> ·
+  <a href="https://github.com/Arifcodes11/aegis-vision">aegis-vision</a> ·
+  <a href="https://github.com/Arifcodes11/Tomato-Plant-Leaf-Disease-Detection-using-Machine-learning">tomato-disease</a> ·
+  <a href="https://github.com/Arifcodes11/Sustainable-Coconut-Cultivation-with-edge-computing-and--data-analytics">cocosmart</a>
+  </sub>
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" height="195" alt="GitHub Stats"/>
