@@ -38,25 +38,20 @@ arif@codeforge:~$ tree /opt/stack -L 2
                    html  css  postgresql  mongodb  docker  git  linux
 ```
 
-## 🚀 Featured
+```console
+arif@codeforge:~$ ps aux | grep -E "flowforge|minikv"
+⬠ flowforge   RUNNING   durable workflows — kill it mid-run, it resumes
+▰ minikv      RUNNING   key-value store — kill -9 loses nothing
+```
 
-**[⬠ FlowForge](https://flowforge-neon-tau.vercel.app)** — durable workflows that survive crashes. Kill it mid-run, it resumes. · [Live](https://flowforge-neon-tau.vercel.app) · [Manual](https://flowforge-neon-tau.vercel.app/manual) · [Code](https://github.com/Arifcodes11/flowforge-workflow-engine)
+**[⬠ FlowForge](https://flowforge-neon-tau.vercel.app)** · [Live](https://flowforge-neon-tau.vercel.app) · [Manual](https://flowforge-neon-tau.vercel.app/manual) · [Code](https://github.com/Arifcodes11/flowforge-workflow-engine)
+**[▰ MiniKV](https://minikv.vercel.app)** · [Live](https://minikv.vercel.app) · [Dashboard](https://minikv.vercel.app/dashboard) · [Code](https://github.com/Arifcodes11/minikv)
 
-**[▰ MiniKV](https://minikv.vercel.app)** — a key-value store that remembers. Java 21, WAL + fsync, replication, pub/sub, clustering — `kill -9` loses nothing. · [Live](https://minikv.vercel.app) · [Dashboard](https://minikv.vercel.app/dashboard) · [Code](https://github.com/Arifcodes11/minikv)
+<sub>**PRODUCTS**</sub> — [Bayzo](https://bayzo.vercel.app) smart parking, Bengaluru · [TaskFlow Pro](https://gettaskflowpro.vercel.app) multi-tenant SaaS · [Ruko Saathi](https://github.com/Arifcodes11/ruko-saathi) scam-pausing extension
 
-## 🛠️ Also live
+<sub>**AI**</sub> — [Meetzo](https://meetzo.vercel.app) AI meetings · [MindOS](https://getmindos.vercel.app) second brain · [DevLedger](https://getdevledger.vercel.app) HN 2.0 · [Aegis Vision](https://getaegisvision.vercel.app) privacy-first surveillance
 
-| Project | One-liner | Links |
-|---|---|---|
-| **Bayzo** | Smart parking for Bengaluru — 10-min holds, UPI QR, gate passes | [Live](https://bayzo.vercel.app) · [Code](https://github.com/Arifcodes11/bayzo) |
-| **TaskFlow Pro** | Multi-tenant SaaS — roles, live Kanban, tenant isolation | [Live](https://gettaskflowpro.vercel.app) · [Code](https://github.com/Arifcodes11/taskflow-pro) |
-| **Ruko Saathi** | Local-only extension pausing OTP/UPI scams, Hindi/Hinglish | [Code](https://github.com/Arifcodes11/ruko-saathi) |
-| **Meetzo** | AI meetings — agents, transcripts, Gemini summaries | [Live](https://meetzo.vercel.app) · [Code](https://github.com/Arifcodes11/meetzo) |
-| **MindOS** | AI second brain — capture memories, ask with citations | [Live](https://getmindos.vercel.app) · [Code](https://github.com/Arifcodes11/mindos) |
-| **DevLedger** | Hacker News 2.0 — natural-language AI search | [Live](https://getdevledger.vercel.app) · [Code](https://github.com/Arifcodes11/devledger-web) |
-| **Aegis Vision** | Privacy-first surveillance ops — no biometric ID | [Live](https://getaegisvision.vercel.app) · [Code](https://github.com/Arifcodes11/aegis-vision) |
-| **Tomato Disease Detection** | Diagnose tomato leaf disease in-browser | [Live](https://tomato-disease-detection-roan.vercel.app) · [Code](https://github.com/Arifcodes11/Tomato-Plant-Leaf-Disease-Detection-using-Machine-learning) |
-| **CocoSmart** | Coconut maturity & disease detection, edge AI | [Live](https://cocosmart-kappa.vercel.app) · [Code](https://github.com/Arifcodes11/Sustainable-Coconut-Cultivation-with-edge-computing-and--data-analytics) |
+<sub>**EDGE AI**</sub> — [Tomato Disease](https://tomato-disease-detection-roan.vercel.app) in-browser diagnosis · [CocoSmart](https://cocosmart-kappa.vercel.app) coconut health
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" height="195" alt="GitHub Stats"/>
