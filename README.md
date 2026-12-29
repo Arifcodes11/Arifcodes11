@@ -42,17 +42,21 @@ arif@codeforge:~$ tree /opt/stack -L 2
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/system-map.svg" width="100%" alt="System map — FlowForge pentagon and MiniKV segment blocks connected to Bayzo, TaskFlow Pro, Ruko Saathi, Meetzo, MindOS, DevLedger, Aegis Vision, Tomato Disease and CocoSmart"/>
 </p>
 
-<p align="center">
-  <code>arif@codeforge:~$ ./flowforge</code> <a href="https://flowforge-neon-tau.vercel.app">--live</a> <a href="https://flowforge-neon-tau.vercel.app/manual">--manual</a> <a href="https://github.com/Arifcodes11/flowforge-workflow-engine">--code</a>
-  &nbsp;&nbsp;<code>|</code>&nbsp;&nbsp;
-  <code>./minikv</code> <a href="https://minikv.vercel.app">--live</a> <a href="https://minikv.vercel.app/dashboard">--dashboard</a> <a href="https://github.com/Arifcodes11/minikv">--code</a>
-</p>
+<div align="center">
+<table>
+<tr><td>
+
+<code>arif@codeforge:~$ ./flowforge</code> <a href="https://flowforge-neon-tau.vercel.app">--live</a> <a href="https://flowforge-neon-tau.vercel.app/manual">--manual</a> <a href="https://github.com/Arifcodes11/flowforge-workflow-engine">--code</a> <code>| ./minikv</code> <a href="https://minikv.vercel.app">--live</a> <a href="https://minikv.vercel.app/dashboard">--dashboard</a> <a href="https://github.com/Arifcodes11/minikv">--code</a>
 
 <code>~/products $</code> [bayzo](https://bayzo.vercel.app) smart-parking-bengaluru · [taskflow-pro](https://gettaskflowpro.vercel.app) multi-tenant-saas · [ruko-saathi](https://github.com/Arifcodes11/ruko-saathi) pauses-otp/upi-scams
 
 <code>~/ai $</code> [meetzo](https://meetzo.vercel.app) ai-meetings · [mindos](https://getmindos.vercel.app) second-brain · [devledger](https://getdevledger.vercel.app) hacker-news-2.0 · [aegis-vision](https://getaegisvision.vercel.app) privacy-first-surveillance
 
 <code>~/edge-ai $</code> [tomato-disease](https://tomato-disease-detection-roan.vercel.app) diagnosed-in-browser · [cocosmart](https://cocosmart-kappa.vercel.app) coconut-health
+
+</td></tr>
+</table>
+</div>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" height="195" alt="GitHub Stats"/>
