@@ -38,43 +38,39 @@ arif@codeforge:~$ tree /opt/stack -L 2
                    html  css  postgresql  mongodb  docker  git  linux
 ```
 
-> ### ⚠ INCIDENT REPORT — two systems were killed. Both came back.
+<div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+```text
+██████ ██      █████  ██   ██ ██████  █████  ██████   █████  ██████
+██     ██     ██   ██ ██   ██ ██     ██   ██ ██   ██ ██      ██
+█████  ██     ██   ██ ██ █ ██ █████  ██   ██ ██████  ██  ███ █████
+██     ██     ██   ██ ███████ ██     ██   ██ ██  ██  ██   ██ ██
+██     ██████  █████   ██ ██  ██      █████  ██   ██  █████  ██████
+```
 
-### ⬠ [FlowForge](https://flowforge-neon-tau.vercel.app)
-`kill -9` mid-workflow → **resumed from the last step.**
-Durable workflow engine. Outbox, retries, delay branches — crashes are just pauses.
+**Workflows that survive crashes.** Kill it mid-run, it resumes.
 
 [Live](https://flowforge-neon-tau.vercel.app) · [Manual](https://flowforge-neon-tau.vercel.app/manual) · [Code](https://github.com/Arifcodes11/flowforge-workflow-engine)
 
-</td>
-<td width="50%" valign="top">
+```text
+██   ██ █████ ██   ██ █████ ██  ██ ██   ██
+███████   ██  ████  ██   ██  ██ ██  ██   ██
+██ █ ██   ██  ██ ██ ██   ██  ████   ██   ██
+██   ██   ██  ██  ████   ██  ██ ██   ██ ██
+██   ██ █████ ██   ██ █████ ██  ██   ███
+```
 
-### ▰ [MiniKV](https://minikv.vercel.app)
-`kill -9` mid-write → **every acknowledged key returned.**
-Redis-style store in Java 21. WAL + fsync, replication, pub/sub, clustering.
+**A key-value store that remembers.** `kill -9` loses nothing.
 
 [Live](https://minikv.vercel.app) · [Dashboard](https://minikv.vercel.app/dashboard) · [Code](https://github.com/Arifcodes11/minikv)
 
-</td>
-</tr>
-</table>
+</div>
 
-<details>
-<summary><b>▸ also survived production</b> — 9 more systems, click to expand</summary>
+<sub>**PRODUCTS**</sub> — [Bayzo](https://bayzo.vercel.app) smart parking, Bengaluru · [TaskFlow Pro](https://gettaskflowpro.vercel.app) multi-tenant SaaS · [Ruko Saathi](https://github.com/Arifcodes11/ruko-saathi) pauses OTP/UPI scams
 
-<br>
+<sub>**AI**</sub> — [Meetzo](https://meetzo.vercel.app) AI meetings · [MindOS](https://getmindos.vercel.app) second brain · [DevLedger](https://getdevledger.vercel.app) Hacker News 2.0 · [Aegis Vision](https://getaegisvision.vercel.app) privacy-first surveillance
 
-**Products** — [Bayzo](https://bayzo.vercel.app) smart parking for Bengaluru · [TaskFlow Pro](https://gettaskflowpro.vercel.app) multi-tenant SaaS · [Ruko Saathi](https://github.com/Arifcodes11/ruko-saathi) pauses OTP/UPI scams
-
-**AI** — [Meetzo](https://meetzo.vercel.app) AI meetings · [MindOS](https://getmindos.vercel.app) second brain · [DevLedger](https://getdevledger.vercel.app) Hacker News 2.0 · [Aegis Vision](https://getaegisvision.vercel.app) privacy-first surveillance
-
-**Edge AI** — [Tomato Disease](https://tomato-disease-detection-roan.vercel.app) diagnosed in-browser · [CocoSmart](https://cocosmart-kappa.vercel.app) coconut health
-
-</details>
+<sub>**EDGE AI**</sub> — [Tomato Disease](https://tomato-disease-detection-roan.vercel.app) diagnosed in-browser · [CocoSmart](https://cocosmart-kappa.vercel.app) coconut health
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" height="195" alt="GitHub Stats"/>
