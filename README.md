@@ -18,7 +18,7 @@ role         = Software Engineer
 degree       = Computer Science Engineering (graduated 2025)
 
 [mission]
-build        = scalable backend systems
+build        = systems that survive crashes
 ship         = REST APIs and microservices
 secure       = Spring Security
 test         = JUnit + Mockito
@@ -42,7 +42,7 @@ arif@codeforge:~$ tree /opt/stack -L 2
 
 **[⬠ FlowForge](https://flowforge-neon-tau.vercel.app)** — durable workflows that survive crashes. Kill it mid-run, it resumes. · [Live](https://flowforge-neon-tau.vercel.app) · [Manual](https://flowforge-neon-tau.vercel.app/manual) · [Code](https://github.com/Arifcodes11/flowforge-workflow-engine)
 
-**[▰ MiniKV](https://minikv.vercel.app)** — Redis-style store in Java 21. Log first, so `kill -9` loses nothing. · [Live](https://minikv.vercel.app) · [Code](https://github.com/Arifcodes11/minikv)
+**[▰ MiniKV](https://minikv.vercel.app)** — a key-value store that remembers. Java 21, WAL + fsync, replication, pub/sub, clustering — `kill -9` loses nothing. · [Live](https://minikv.vercel.app) · [Dashboard](https://minikv.vercel.app/dashboard) · [Code](https://github.com/Arifcodes11/minikv)
 
 ## 🛠️ Also live
 
