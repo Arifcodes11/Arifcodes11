@@ -41,7 +41,7 @@ arif@codeforge:~$ tree /opt/stack -L 2
 ## Projects
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/amoeba.svg" width="100%" alt="Animated amoeba containing eleven equal projects: FlowForge, MiniKV, Bayzo, TaskFlow Pro, Ruko Saathi, Meetzo, MindOS, DevLedger, Aegis Vision, Tomato Disease and CocoSmart"/>
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/amoeba.svg?v=loop1" width="700" alt="Animated amoeba containing eleven equal projects: FlowForge, MiniKV, Bayzo, TaskFlow Pro, Ruko Saathi, Meetzo, MindOS, DevLedger, Aegis Vision, Tomato Disease and CocoSmart"/>
 </p>
 
 <p align="center">
