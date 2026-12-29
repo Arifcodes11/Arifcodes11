@@ -7,14 +7,14 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1000&color=50F0FF&center=true&vCenter=true&width=760&height=34&lines=Software+Engineer;Java+Backend+Developer;Spring+Boot+%7C+Microservices+%7C+Kafka" alt="Roles"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1000&color=50F0FF&center=true&vCenter=true&width=760&height=34&lines=Software+Engineer;Java+%7C+Spring+Boot+%7C+Microservices+%7C+Kafka" alt="Roles"/>
 </p>
 
 ```console
 arif@codeforge:~$ cat /etc/arif/about.conf
 [identity]
 name         = Mohammed Arif
-role         = Software Engineer | Java Backend Developer
+role         = Software Engineer
 degree       = Computer Science Engineering (graduated 2025)
 
 [mission]
