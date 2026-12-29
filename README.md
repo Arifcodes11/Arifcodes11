@@ -38,29 +38,26 @@ arif@codeforge:~$ tree /opt/stack -L 2
                    html  css  postgresql  mongodb  docker  git  linux
 ```
 
-## 🚀 Featured Project — FlowForge
+## 🚀 Featured
 
-**[FlowForge — Workflows that survive crashes](https://flowforge-neon-tau.vercel.app)** · durable workflow automation engine, live · status: ongoing
+**[⬠ FlowForge](https://flowforge-neon-tau.vercel.app)** — durable workflows that survive crashes. Kill it mid-run, it resumes. · [Live](https://flowforge-neon-tau.vercel.app) · [Manual](https://flowforge-neon-tau.vercel.app/manual) · [Code](https://github.com/Arifcodes11/flowforge-workflow-engine)
 
-A mini Zapier/n8n built around one hard guarantee: kill the process mid-run and nothing is lost. Visual builder, retries with backoff, persisted delays, branching and idempotent side effects — every step journaled, replayed on restart.
+**[▰ MiniKV](https://minikv.vercel.app)** — Redis-style store in Java 21. Log first, so `kill -9` loses nothing. · [Live](https://minikv.vercel.app) · [Code](https://github.com/Arifcodes11/minikv)
 
-- **Backend:** Java 21 · Spring Boot · PostgreSQL (Neon)
-- **Frontend:** Next.js · TypeScript · Three.js visual editor
-- **Deployed free:** Vercel + Render + Neon
+## 🛠️ Also live
 
-[🌐 Live Demo](https://flowforge-neon-tau.vercel.app) · [📖 User Manual](https://flowforge-neon-tau.vercel.app/manual) · [💻 Source Code](https://github.com/Arifcodes11/flowforge-workflow-engine)
-
-## 🛠️ Also Live
-
-| Project | What it proves | Links |
+| Project | One-liner | Links |
 |---|---|---|
-| **MiniKV** | Redis-style key-value store in Java 21 — every write hits a write-ahead log before memory, so `kill -9` loses nothing; restart replays the log | [Live](https://minikv.vercel.app) · [Code](https://github.com/Arifcodes11/minikv) |
-| **Bayzo** | Smart parking for Bengaluru — live slot map, 10-minute holds, QR passes; transactional booking + Redis holds + Kafka for the two-drivers-one-bay race | [Live](https://bayzo.vercel.app) · [Code](https://github.com/Arifcodes11/bayzo) |
-| **TaskFlow Pro** | Multi-tenant project SaaS — workspaces, Admin/Manager/Member roles, live Kanban, tenant isolation proven by tests | [Live](https://gettaskflowpro.vercel.app) · [Code](https://github.com/Arifcodes11/taskflow-pro) |
-| **Ruko Saathi** | Free, local-only Chrome extension that pauses OTP/UPI/KYC/APK scams with Hindi/Hinglish warnings for families | [Code](https://github.com/Arifcodes11/ruko-saathi) |
+| **Bayzo** | Smart parking for Bengaluru — 10-min holds, UPI QR, gate passes | [Live](https://bayzo.vercel.app) · [Code](https://github.com/Arifcodes11/bayzo) |
+| **TaskFlow Pro** | Multi-tenant SaaS — roles, live Kanban, tenant isolation | [Live](https://gettaskflowpro.vercel.app) · [Code](https://github.com/Arifcodes11/taskflow-pro) |
+| **Ruko Saathi** | Local-only extension pausing OTP/UPI scams, Hindi/Hinglish | [Code](https://github.com/Arifcodes11/ruko-saathi) |
+| **Meetzo** | AI meetings — agents, transcripts, Gemini summaries | [Live](https://meetzo.vercel.app) · [Code](https://github.com/Arifcodes11/meetzo) |
+| **MindOS** | AI second brain — capture memories, ask with citations | [Live](https://getmindos.vercel.app) · [Code](https://github.com/Arifcodes11/mindos) |
+| **DevLedger** | Hacker News 2.0 — natural-language AI search | [Live](https://getdevledger.vercel.app) · [Code](https://github.com/Arifcodes11/devledger-web) |
+| **Aegis Vision** | Privacy-first surveillance ops — no biometric ID | [Live](https://getaegisvision.vercel.app) · [Code](https://github.com/Arifcodes11/aegis-vision) |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" height="195" alt="GitHub Stats"/>
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg"" height="195" alt="GitHub Stats"/>
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/langs.svg" height="195" alt="Most Used Languages"/>
 </p>
 
