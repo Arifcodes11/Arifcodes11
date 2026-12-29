@@ -55,6 +55,8 @@ arif@codeforge:~$ tree /opt/stack -L 2
 | **MindOS** | AI second brain — capture memories, ask with citations | [Live](https://getmindos.vercel.app) · [Code](https://github.com/Arifcodes11/mindos) |
 | **DevLedger** | Hacker News 2.0 — natural-language AI search | [Live](https://getdevledger.vercel.app) · [Code](https://github.com/Arifcodes11/devledger-web) |
 | **Aegis Vision** | Privacy-first surveillance ops — no biometric ID | [Live](https://getaegisvision.vercel.app) · [Code](https://github.com/Arifcodes11/aegis-vision) |
+| **Tomato Disease Detection** | Diagnose tomato leaf disease in-browser | [Live](https://tomato-disease-detection-roan.vercel.app) · [Code](https://github.com/Arifcodes11/Tomato-Plant-Leaf-Disease-Detection-using-Machine-learning) |
+| **CocoSmart** | Coconut maturity & disease detection, edge AI | [Live](https://cocosmart-kappa.vercel.app) · [Code](https://github.com/Arifcodes11/Sustainable-Coconut-Cultivation-with-edge-computing-and--data-analytics) |
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" height="195" alt="GitHub Stats"/>
