@@ -35,40 +35,62 @@
 <circle cx="215" cy="525" r="5"><animate attributeName="cx" values="215;240;215" dur="7.5s" repeatCount="indefinite"/></circle>
 <circle cx="600" cy="92" r="3.5"><animate attributeName="cy" values="92;78;92" dur="5s" repeatCount="indefinite"/></circle>
 </g>
-<text x="600" y="112" text-anchor="middle" class="title">ELEVEN SYSTEMS</text>
-<text x="600" y="140" text-anchor="middle" class="sub">ONE LIVING CODEBASE · ALL EQUAL</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.011;0.072;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 22;0 22;0 0;0 0;0 -10;0 -10" keyTimes="0;0.011;0.072;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/><text x="600" y="112" text-anchor="middle" class="title">ELEVEN SYSTEMS</text>
+<text x="600" y="140" text-anchor="middle" class="sub">ONE LIVING CODEBASE · ALL EQUAL</text></g>
 
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.067;0.128;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 22;0 22;0 0;0 0;0 -10;0 -10" keyTimes="0;0.067;0.128;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/>
   <circle cx="255" cy="183" r="6" fill="#e8e8ec"><animate attributeName="r" values="5;7.5;5" dur="2.40s" repeatCount="indefinite"/></circle>
   <text x="277" y="190" class="name">FlowForge</text>
   <text x="277" y="214" class="desc">workflows survive crashes</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.106;0.167;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 22;0 22;0 0;0 0;0 -10;0 -10" keyTimes="0;0.106;0.167;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/>
   <circle cx="255" cy="251" r="6" fill="#ffb224"><animate attributeName="r" values="5;7.5;5" dur="2.57s" repeatCount="indefinite"/></circle>
   <text x="277" y="258" class="name">MiniKV</text>
   <text x="277" y="282" class="desc">key-value store remembers</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.144;0.206;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 22;0 22;0 0;0 0;0 -10;0 -10" keyTimes="0;0.144;0.206;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/>
   <circle cx="255" cy="319" r="6" fill="#e8e8ec"><animate attributeName="r" values="5;7.5;5" dur="2.74s" repeatCount="indefinite"/></circle>
   <text x="277" y="326" class="name">Bayzo</text>
   <text x="277" y="350" class="desc">smart parking · Bengaluru</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.183;0.244;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 22;0 22;0 0;0 0;0 -10;0 -10" keyTimes="0;0.183;0.244;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/>
   <circle cx="255" cy="387" r="6" fill="#ffb224"><animate attributeName="r" values="5;7.5;5" dur="2.91s" repeatCount="indefinite"/></circle>
   <text x="277" y="394" class="name">TaskFlow Pro</text>
   <text x="277" y="418" class="desc">multi-tenant SaaS</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.222;0.283;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 22;0 22;0 0;0 0;0 -10;0 -10" keyTimes="0;0.222;0.283;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/>
   <circle cx="255" cy="455" r="6" fill="#e8e8ec"><animate attributeName="r" values="5;7.5;5" dur="3.08s" repeatCount="indefinite"/></circle>
   <text x="277" y="462" class="name">Ruko Saathi</text>
   <text x="277" y="486" class="desc">pauses OTP / UPI scams</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.261;0.322;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 22;0 22;0 0;0 0;0 -10;0 -10" keyTimes="0;0.261;0.322;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/>
   <circle cx="255" cy="523" r="6" fill="#ffb224"><animate attributeName="r" values="5;7.5;5" dur="3.25s" repeatCount="indefinite"/></circle>
   <text x="277" y="530" class="name">Meetzo</text>
   <text x="277" y="554" class="desc">AI meetings</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.300;0.361;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 22;0 22;0 0;0 0;0 -10;0 -10" keyTimes="0;0.300;0.361;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/>
   <circle cx="650" cy="217" r="6" fill="#e8e8ec"><animate attributeName="r" values="5;7.5;5" dur="3.42s" repeatCount="indefinite"/></circle>
   <text x="672" y="224" class="name">MindOS</text>
   <text x="672" y="248" class="desc">second brain</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.339;0.400;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 22;0 22;0 0;0 0;0 -10;0 -10" keyTimes="0;0.339;0.400;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/>
   <circle cx="650" cy="285" r="6" fill="#ffb224"><animate attributeName="r" values="5;7.5;5" dur="3.59s" repeatCount="indefinite"/></circle>
   <text x="672" y="292" class="name">DevLedger</text>
   <text x="672" y="316" class="desc">Hacker News 2.0</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.378;0.439;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 22;0 22;0 0;0 0;0 -10;0 -10" keyTimes="0;0.378;0.439;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/>
   <circle cx="650" cy="353" r="6" fill="#e8e8ec"><animate attributeName="r" values="5;7.5;5" dur="3.76s" repeatCount="indefinite"/></circle>
   <text x="672" y="360" class="name">Aegis Vision</text>
   <text x="672" y="384" class="desc">privacy-first surveillance</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.417;0.478;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 22;0 22;0 0;0 0;0 -10;0 -10" keyTimes="0;0.417;0.478;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/>
   <circle cx="650" cy="421" r="6" fill="#ffb224"><animate attributeName="r" values="5;7.5;5" dur="3.93s" repeatCount="indefinite"/></circle>
   <text x="672" y="428" class="name">Tomato Disease</text>
   <text x="672" y="452" class="desc">in-browser diagnosis</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.456;0.517;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 22;0 22;0 0;0 0;0 -10;0 -10" keyTimes="0;0.456;0.517;0.867;0.933;1" dur="9.0s" repeatCount="indefinite"/>
   <circle cx="650" cy="489" r="6" fill="#e8e8ec"><animate attributeName="r" values="5;7.5;5" dur="4.10s" repeatCount="indefinite"/></circle>
   <text x="672" y="496" class="name">CocoSmart</text>
   <text x="672" y="520" class="desc">coconut health · edge AI</text>
+  </g>
 </svg>
