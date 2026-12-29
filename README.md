@@ -38,25 +38,21 @@ arif@codeforge:~$ tree /opt/stack -L 2
                    html  css  postgresql  mongodb  docker  git  linux
 ```
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/system-map.svg" width="100%" alt="System map — FlowForge pentagon and MiniKV segment blocks connected to Bayzo, TaskFlow Pro, Ruko Saathi, Meetzo, MindOS, DevLedger, Aegis Vision, Tomato Disease and CocoSmart"/>
-</p>
+```http
+# arif.dev — all routes live
+```
 
-<div align="center">
-<table>
-<tr><td>
-
-<code>arif@codeforge:~$ ./flowforge</code> <a href="https://flowforge-neon-tau.vercel.app">--live</a> <a href="https://flowforge-neon-tau.vercel.app/manual">--manual</a> <a href="https://github.com/Arifcodes11/flowforge-workflow-engine">--code</a> <code>| ./minikv</code> <a href="https://minikv.vercel.app">--live</a> <a href="https://minikv.vercel.app/dashboard">--dashboard</a> <a href="https://github.com/Arifcodes11/minikv">--code</a>
-
-<code>~/products $</code> [bayzo](https://bayzo.vercel.app) smart-parking-bengaluru · [taskflow-pro](https://gettaskflowpro.vercel.app) multi-tenant-saas · [ruko-saathi](https://github.com/Arifcodes11/ruko-saathi) pauses-otp/upi-scams
-
-<code>~/ai $</code> [meetzo](https://meetzo.vercel.app) ai-meetings · [mindos](https://getmindos.vercel.app) second-brain · [devledger](https://getdevledger.vercel.app) hacker-news-2.0 · [aegis-vision](https://getaegisvision.vercel.app) privacy-first-surveillance
-
-<code>~/edge-ai $</code> [tomato-disease](https://tomato-disease-detection-roan.vercel.app) diagnosed-in-browser · [cocosmart](https://cocosmart-kappa.vercel.app) coconut-health
-
-</td></tr>
-</table>
-</div>
+`GET /flowforge` → workflows that survive crashes · `200 OK` · [live](https://flowforge-neon-tau.vercel.app) · [code](https://github.com/Arifcodes11/flowforge-workflow-engine)
+`GET /minikv` → a key-value store that remembers · `200 OK` · [live](https://minikv.vercel.app) · [code](https://github.com/Arifcodes11/minikv)
+`GET /bayzo` → smart parking for Bengaluru · `200 OK` · [live](https://bayzo.vercel.app) · [code](https://github.com/Arifcodes11/bayzo)
+`GET /taskflow-pro` → multi-tenant task management SaaS · `200 OK` · [live](https://gettaskflowpro.vercel.app) · [code](https://github.com/Arifcodes11/taskflow-pro)
+`GET /ruko-saathi` → pauses OTP/UPI scams, Hindi/Hinglish · `200 OK` · [code](https://github.com/Arifcodes11/ruko-saathi)
+`GET /meetzo` → AI meetings with agents + summaries · `200 OK` · [live](https://meetzo.vercel.app) · [code](https://github.com/Arifcodes11/meetzo)
+`GET /mindos` → AI second brain with citations · `200 OK` · [live](https://getmindos.vercel.app) · [code](https://github.com/Arifcodes11/mindos)
+`GET /devledger` → Hacker News 2.0, AI search · `200 OK` · [live](https://getdevledger.vercel.app) · [code](https://github.com/Arifcodes11/devledger-web)
+`GET /aegis-vision` → privacy-first surveillance ops · `200 OK` · [live](https://getaegisvision.vercel.app) · [code](https://github.com/Arifcodes11/aegis-vision)
+`GET /tomato-disease` → diagnose leaf disease in-browser · `200 OK` · [live](https://tomato-disease-detection-roan.vercel.app) · [code](https://github.com/Arifcodes11/Tomato-Plant-Leaf-Disease-Detection-using-Machine-learning)
+`GET /cocosmart` → coconut maturity + disease, edge AI · `200 OK` · [live](https://cocosmart-kappa.vercel.app) · [code](https://github.com/Arifcodes11/Sustainable-Coconut-Cultivation-with-edge-computing-and--data-analytics)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" height="195" alt="GitHub Stats"/>
