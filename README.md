@@ -40,21 +40,128 @@ arif@codeforge:~$ tree /opt/stack -L 2
 
 ## Projects
 
-<img align="left" width="360" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/amoeba.svg?v=loop2" alt="Animated amoeba showing one project at a time, looping through eleven projects"/>
+```console
+arif@codeforge:~$ curl /api/v1/projects
+HTTP/1.1 200 OK    # 11 projects. open any endpoint below.
+```
 
-- **FlowForge** — workflows that survive crashes · [live](https://flowforge-neon-tau.vercel.app) · [code](https://github.com/Arifcodes11/flowforge-workflow-engine)
-- **MiniKV** — a key-value store that remembers · [live](https://minikv.vercel.app) · [code](https://github.com/Arifcodes11/minikv)
-- **Bayzo** — smart parking for Bengaluru · [live](https://bayzo.vercel.app) · [code](https://github.com/Arifcodes11/bayzo)
-- **TaskFlow Pro** — multi-tenant task management SaaS · [live](https://gettaskflowpro.vercel.app) · [code](https://github.com/Arifcodes11/taskflow-pro)
-- **Ruko Saathi** — pauses OTP/UPI scams, Hindi/Hinglish · [code](https://github.com/Arifcodes11/ruko-saathi)
-- **Meetzo** — AI meetings with agents + summaries · [live](https://meetzo.vercel.app) · [code](https://github.com/Arifcodes11/meetzo)
-- **MindOS** — AI second brain with citations · [live](https://getmindos.vercel.app) · [code](https://github.com/Arifcodes11/mindos)
-- **DevLedger** — Hacker News 2.0, AI search · [live](https://getdevledger.vercel.app) · [code](https://github.com/Arifcodes11/devledger-web)
-- **Aegis Vision** — privacy-first surveillance ops · [live](https://getaegisvision.vercel.app) · [code](https://github.com/Arifcodes11/aegis-vision)
-- **Tomato Disease** — diagnose leaf disease in-browser · [live](https://tomato-disease-detection-roan.vercel.app) · [code](https://github.com/Arifcodes11/Tomato-Plant-Leaf-Disease-Detection-using-Machine-learning)
-- **CocoSmart** — coconut maturity + disease, edge AI · [live](https://cocosmart-kappa.vercel.app) · [code](https://github.com/Arifcodes11/Sustainable-Coconut-Cultivation-with-edge-computing-and--data-analytics)
+### ⚙️ Systems that survive
 
-<br clear="all">
+<details open>
+<summary>🟩 <code>POST</code> <code>/workflows</code> — <b>FlowForge</b></summary>
+<br>
+
+> workflows that survive crashes
+
+**[▶ Try it live](https://flowforge-neon-tau.vercel.app)** &nbsp;·&nbsp; **[⌥ Read the code](https://github.com/Arifcodes11/flowforge-workflow-engine)**
+
+</details>
+
+<details>
+<summary>🟦 <code>GET</code> <code>/keys/{key}</code> — <b>MiniKV</b></summary>
+<br>
+
+> a key-value store that remembers
+
+**[▶ Try it live](https://minikv.vercel.app)** &nbsp;·&nbsp; **[⌥ Read the code](https://github.com/Arifcodes11/minikv)**
+
+</details>
+
+### 🏙️ Real-world products
+
+<details>
+<summary>🟦 <code>GET</code> <code>/parking/bengaluru</code> — <b>Bayzo</b></summary>
+<br>
+
+> smart parking for Bengaluru
+
+**[▶ Try it live](https://bayzo.vercel.app)** &nbsp;·&nbsp; **[⌥ Read the code](https://github.com/Arifcodes11/bayzo)**
+
+</details>
+
+<details>
+<summary>🟩 <code>POST</code> <code>/tenants/{id}/tasks</code> — <b>TaskFlow Pro</b></summary>
+<br>
+
+> multi-tenant task management SaaS
+
+**[▶ Try it live](https://gettaskflowpro.vercel.app)** &nbsp;·&nbsp; **[⌥ Read the code](https://github.com/Arifcodes11/taskflow-pro)**
+
+</details>
+
+### 🧠 AI
+
+<details>
+<summary>🟩 <code>POST</code> <code>/meetings</code> — <b>Meetzo</b></summary>
+<br>
+
+> AI meetings with agents + summaries
+
+**[▶ Try it live](https://meetzo.vercel.app)** &nbsp;·&nbsp; **[⌥ Read the code](https://github.com/Arifcodes11/meetzo)**
+
+</details>
+
+<details>
+<summary>🟦 <code>GET</code> <code>/brain/search</code> — <b>MindOS</b></summary>
+<br>
+
+> AI second brain with citations
+
+**[▶ Try it live](https://getmindos.vercel.app)** &nbsp;·&nbsp; **[⌥ Read the code](https://github.com/Arifcodes11/mindos)**
+
+</details>
+
+<details>
+<summary>🟦 <code>GET</code> <code>/news/search</code> — <b>DevLedger</b></summary>
+<br>
+
+> Hacker News 2.0, AI search
+
+**[▶ Try it live](https://getdevledger.vercel.app)** &nbsp;·&nbsp; **[⌥ Read the code](https://github.com/Arifcodes11/devledger-web)**
+
+</details>
+
+### 🛡️ Safety and vision
+
+<details>
+<summary>🟩 <code>POST</code> <code>/scams/pause</code> — <b>Ruko Saathi</b></summary>
+<br>
+
+> pauses OTP/UPI scams, Hindi/Hinglish
+
+**[⌥ Read the code](https://github.com/Arifcodes11/ruko-saathi)**
+
+</details>
+
+<details>
+<summary>🟦 <code>GET</code> <code>/surveillance/ops</code> — <b>Aegis Vision</b></summary>
+<br>
+
+> privacy-first surveillance ops
+
+**[▶ Try it live](https://getaegisvision.vercel.app)** &nbsp;·&nbsp; **[⌥ Read the code](https://github.com/Arifcodes11/aegis-vision)**
+
+</details>
+
+<details>
+<summary>🟩 <code>POST</code> <code>/leaves/diagnose</code> — <b>Tomato Disease</b></summary>
+<br>
+
+> diagnose leaf disease in-browser
+
+**[▶ Try it live](https://tomato-disease-detection-roan.vercel.app)** &nbsp;·&nbsp; **[⌥ Read the code](https://github.com/Arifcodes11/Tomato-Plant-Leaf-Disease-Detection-using-Machine-learning)**
+
+</details>
+
+<details>
+<summary>🟩 <code>POST</code> <code>/coconuts/inspect</code> — <b>CocoSmart</b></summary>
+<br>
+
+> coconut maturity + disease, edge AI
+
+**[▶ Try it live](https://cocosmart-kappa.vercel.app)** &nbsp;·&nbsp; **[⌥ Read the code](https://github.com/Arifcodes11/Sustainable-Coconut-Cultivation-with-edge-computing-and--data-analytics)**
+
+</details>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" height="195" alt="GitHub Stats"/>
