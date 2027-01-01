@@ -52,4 +52,4 @@ arif@codeforge:~$ tree /opt/stack -L 2
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 </p>
 
-  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/footer-glitch.svg" width="100%" alt="eat sleep code repeat"/>
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/footer-scramble.svg" width="100%" alt="eat sleep code repeat"/>
