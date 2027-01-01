@@ -3,11 +3,8 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=760&height=42&repeat=false&lines=Hello+World%2C+I'm+Mohammed+Arif%21" alt="Hello World, I'm Mohammed Arif!"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1000&color=50F0FF&center=true&vCenter=true&width=760&height=34&lines=Software+Engineer;Java+%7C+Spring+Boot+%7C+Microservices+%7C+Kafka" alt="Roles"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=380&height=42&repeat=false&lines=Hello+World%2C+I'm+Mohammed+Arif%21" alt="Hello World, I'm Mohammed Arif!" width="49%"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2500&pause=1000&color=50F0FF&center=true&vCenter=true&width=380&height=42&lines=Software+Engineer;Java+%7C+Spring+Boot+%7C+Microservices+%7C+Kafka" alt="Roles" width="49%"/>
 </p>
 
 ```console
