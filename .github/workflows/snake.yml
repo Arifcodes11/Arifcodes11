@@ -48,8 +48,8 @@ jobs:
                   w = float(re.search(r'width="([\d.]+)"', s).group(1))
                   h = float(re.search(r'height="([\d.]+)"', s).group(1))
                   x = y = 0
-              rect = f'<rect x="{x+0.5}" y="{y+0.5}" width="{w-1}" height="{h-1}" rx="8" fill="none" stroke="#243f55" stroke-width="1"/>'
-              if 'stroke="#243f55"' not in s:
+              rect = f'<rect x="{x+0.5}" y="{y+0.5}" width="{w-1}" height="{h-1}" rx="8" fill="none" stroke="#3b6bb5" stroke-width="2.5"/>'
+              if 'stroke="#3b6bb5"' not in s:
                   s = s.replace('</svg>', rect + '</svg>')
                   f.write_text(s)
           PYEOF
