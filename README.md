@@ -37,12 +37,11 @@ arif@codeforge:~$ tree /opt/stack -L 2
 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" height="195" alt="GitHub Stats"/>
-  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/langs.svg" height="195" alt="Most Used Languages"/>
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" width="62.3%" alt="GitHub Stats"/><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/langs.svg" width="37.7%" alt="Most Used Languages"/>
 </p>
 
 <p align="center">
-  <img src="assets/profile/streak-anime-banner-wider.gif" width="100%" alt="Contribution streak" />
+  <img src="assets/profile/streak-anime-coding-banner-same-size.gif" width="100%" alt="Contribution streak" />
 </p>
 
 <p align="right">
@@ -50,7 +49,7 @@ arif@codeforge:~$ tree /opt/stack -L 2
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/output/github-snake-dark.svg" alt="GitHub Contribution Snake"/>
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 </p>
 
 <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/footer-text-only.svg" width="100%" alt="eat sleep code repeat"/>
