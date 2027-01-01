@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120">
 <style>
 .t{font-family:'JetBrains Mono',Consolas,monospace;font-size:40px;letter-spacing:4px}
-.a{fill:#7fb8cc}.b{fill:#5aa8c4}.c{fill:#2a9dc4;font-weight:700}.d{fill:#7fb8cc;font-weight:700}
-.arr{fill:#3d6a82;font-size:34px}
+.a{fill:#a8c4d4}.b{fill:#7fa3ba}.c{fill:#f0e6c8;font-weight:700}.d{fill:#a8c4d4;font-weight:700}
+.arr{fill:#4a6a80;font-size:34px}
 </style>
 <text class="t" x="600" y="72" text-anchor="middle"><tspan class="a">eat</tspan><tspan class="arr"> → </tspan><tspan class="b">sleep</tspan><tspan class="arr"> → </tspan><tspan class="c">code</tspan><tspan class="arr"> → </tspan><tspan class="d">repeat</tspan><tspan class="arr"> ↻</tspan></text>
 </svg>
