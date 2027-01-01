@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340">
+<text x="10" y="34" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="700" fill="#f0e6c8">arif@codeforge:~$ tree /opt/stack -L 2</text>
+<text x="10" y="61" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">/opt/stack</text>
+<text x="10" y="88" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">├── core/          java  spring-mvc  spring-boot  spring-security</text>
+<text x="10" y="115" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">├── architecture/  rest-apis  microservices</text>
+<text x="10" y="142" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">├── messaging/     kafka</text>
+<text x="10" y="169" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">├── cache/         redis</text>
+<text x="10" y="196" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">├── database/      mysql  nosql</text>
+<text x="10" y="223" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">├── cloud/         aws</text>
+<text x="10" y="250" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">├── tooling/       maven  junit  mockito</text>
+<text x="10" y="277" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">└── extras/        js  ts  nodejs  express  react  cpp  go  python</text>
+<text x="10" y="304" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">                   html  css  postgresql  mongodb  docker  git  linux</text>
+</svg>

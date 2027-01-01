@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310">
+<text x="10" y="34" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="700" fill="#f0e6c8">arif@codeforge:~$ cat /etc/arif/about.conf</text>
+<text x="10" y="61" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="700" fill="#a8c4d4">[identity]</text>
+<text x="10" y="88" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">name         = Mohammed Arif</text>
+<text x="10" y="115" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">role         = Software Engineer</text>
+<text x="10" y="142" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">degree       = Computer Science Engineering (graduated 2025)</text>
+<text x="10" y="169" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="700" fill="#a8c4d4">[mission]</text>
+<text x="10" y="196" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">build        = systems that survive crashes</text>
+<text x="10" y="223" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">ship         = REST APIs and microservices</text>
+<text x="10" y="250" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">secure       = Spring Security</text>
+<text x="10" y="277" font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="400" fill="#7fa3ba">test         = JUnit + Mockito</text>
+</svg>
