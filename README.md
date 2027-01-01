@@ -35,9 +35,6 @@ arif@codeforge:~$ tree /opt/stack -L 2
                    html  css  postgresql  mongodb  docker  git  linux
 ```
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/Cid%20GIF.gif" alt="CID meme" width="400">
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" height="195" alt="GitHub Stats"/>
