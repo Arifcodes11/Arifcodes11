@@ -41,7 +41,7 @@ arif@codeforge:~$ tree /opt/stack -L 2
 </p>
 
 <p align="center">
-  <img src="assets/profile/streak-banner-fixed.gif" width="100%" alt="Contribution streak" />
+  <img src="assets/profile/streak-banner-fixed2.gif" width="100%" alt="Contribution streak" />
 </p>
 
 <p align="right">
