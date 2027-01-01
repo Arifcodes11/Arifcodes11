@@ -53,4 +53,4 @@ arif@codeforge:~$ tree /opt/stack -L 2
   <a href="https://arifcodes11.github.io"><b>&gt; ssh arif@codeforge</b></a>
 </p>
 
-<p align="center"><code>eat · sleep · code · repeat</code></p>
+<img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/footer-text-only.svg" width="100%" alt="eat sleep code repeat"/>
