@@ -55,7 +55,7 @@ jobs:
                   face = '<circle class="s s0" cx="10" cy="5.5" r="1.9" style="fill:#0b1630"/><circle class="s s0" cx="5.5" cy="5.5" r="1.9" style="fill:#0b1630"/><path class="s s0" d="M4.5 10 Q8 13.5 11.5 10" style="fill:none;stroke:#0b1630;stroke-width:1.4;stroke-linecap:round"/>'
                   if 'cx="10" cy="5.5"' not in s:
                       s = s.replace('</svg>', face + '</svg>')
-                        f.write_text(s)
+                      f.write_text(s)
         
           PYEOF
 
