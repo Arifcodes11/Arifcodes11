@@ -7,9 +7,33 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2500&pause=1000&color=50F0FF&center=true&vCenter=true&width=380&height=42&lines=Software+Engineer+%7C+Backend+Developer;Java+%7C+Spring+Boot+%7C+Microservices+%7C+Kafka" alt="Roles" width="49%"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/about-letters.svg" width="100%" alt="about.conf"/>
+```console
+arif@codeforge:~$ cat /etc/arif/about.conf
+[identity]
+name         = Mohammed Arif
+role         = Software Engineer
+degree       = Computer Science Engineering (graduated 2025)
 
-<img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/stack-letters.svg" width="100%" alt="stack tree"/>
+[mission]
+build        = systems that survive crashes
+ship         = REST APIs and microservices
+secure       = Spring Security
+test         = JUnit + Mockito
+```
+
+```console
+arif@codeforge:~$ tree /opt/stack -L 2
+/opt/stack
+├── core/          java  spring-mvc  spring-boot  spring-security
+├── architecture/  rest-apis  microservices
+├── messaging/     kafka
+├── cache/         redis
+├── database/      mysql  nosql
+├── cloud/         aws
+├── tooling/       maven  junit  mockito
+└── extras/        js  ts  nodejs  express  react  cpp  go  python
+                   html  css  postgresql  mongodb  docker  git  linux
+```
 
 
 <p align="center">
