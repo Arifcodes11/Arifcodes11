@@ -31,6 +31,28 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Add thin border box to snake SVGs
+        run: |
+          python3 - << 'PYEOF'
+          import re, pathlib
+          for name in ["dist/github-snake.svg", "dist/github-snake-dark.svg"]:
+              f = pathlib.Path(name)
+              if not f.exists():
+                  continue
+              s = f.read_text()
+              m = re.search(r'viewBox="([\d.\- ]+)"', s)
+              if m:
+                  x, y, w, h = [float(v) for v in m.group(1).split()]
+              else:
+                  w = float(re.search(r'width="([\d.]+)"', s).group(1))
+                  h = float(re.search(r'height="([\d.]+)"', s).group(1))
+                  x = y = 0
+              rect = f'<rect x="{x+0.5}" y="{y+0.5}" width="{w-1}" height="{h-1}" rx="8" fill="none" stroke="#243f55" stroke-width="1"/>'
+              if 'stroke="#243f55"' not in s:
+                  s = s.replace('</svg>', rect + '</svg>')
+                  f.write_text(s)
+          PYEOF
+
       - name: Deploy to Output Branch
         uses: peaceiris/actions-gh-pages@v4
         with:
