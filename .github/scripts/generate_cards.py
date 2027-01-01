@@ -104,10 +104,14 @@ def fetch_live(token, login):
         page = gql(token, REPOS_Q, {"login": login, "after": after})["user"]["repositories"]
         for repo in page["nodes"]:
             stars += repo["stargazerCount"]
-            for edge in repo["languages"]["edges"]:
+            edges = repo["languages"]["edges"]
+            repo_total = sum(edge["size"] for edge in edges) or 1
+            for edge in edges:
                 name = edge["node"]["name"]
                 entry = langs.setdefault(name, {"size": 0, "color": edge["node"]["color"]})
-                entry["size"] += edge["size"]
+                # Equal weight per repository: one huge repo cannot drown
+                # out languages used across many smaller projects.
+                entry["size"] += 1000 * edge["size"] / repo_total
         if not page["pageInfo"]["hasNextPage"]:
             break
         after = page["pageInfo"]["endCursor"]
