@@ -33,6 +33,7 @@ jobs:
 
       - name: Add thin border box to snake SVGs
         run: |
+          sudo chmod -R a+rw dist
           python3 - << 'PYEOF'
           import re, pathlib
           for name in ["dist/github-snake.svg", "dist/github-snake-dark.svg"]:
