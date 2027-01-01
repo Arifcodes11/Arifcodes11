@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/dysto _.gif" alt="Coder on a rooftop in a dystopian city with UFOs" width="780">
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/dysto _.gif" alt="Coder on a rooftop in a dystopian city with UFOs" width="100%">
 </p>
 
 <p align="center">
