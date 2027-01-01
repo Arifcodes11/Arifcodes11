@@ -10,7 +10,7 @@
 .s3{animation-name:s3}@keyframes s3{0%{opacity:0}6%{opacity:1}8%,100%{opacity:0}}
 .s4{animation-name:s4}@keyframes s4{0%{opacity:0}8%{opacity:1}10%,100%{opacity:0}}
 .spin{transform-origin:894.8px 46px;animation:spin 4.5s ease-in-out infinite}@keyframes spin{0%,78%{transform:rotate(0deg)}98%,100%{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){.s,.r,.spin{animation:none}}</style><text x="500" y="16" fill="#3b6bb5" opacity="0.16" style="font-size:13px;font-weight:400;letter-spacing:4px">10100010 00011000 10000100 00110010 00100001 11111100 00111110 01010110 01111100 11001111 10110010 01001110 01110111 11000000<animate attributeName="opacity" values="0.16;0.064;0.16" dur="4.5s" repeatCount="indefinite"/></text><text x="500" y="84" fill="#3b6bb5" opacity="0.13" style="font-size:13px;font-weight:400;letter-spacing:4px">00101100 11100111 11011000 01001000 00100010 11110011 11100011 10001001 01101010 00100110 01110111 10000101 01011001 01011011<animate attributeName="opacity" values="0.13;0.052000000000000005;0.13" dur="4.5s" repeatCount="indefinite"/></text>
+@media (prefers-reduced-motion:reduce){.s,.r,.spin{animation:none}}</style>
 <text class="r" x="105.2" y="58" fill="#a8c4d4" style="animation-delay:-4.50s">e</text>
 <text class="s s0" x="105.2" y="58" fill="#a8c4d4" style="animation-delay:-4.50s">+</text>
 <text class="s s1" x="105.2" y="58" fill="#a8c4d4" style="animation-delay:-4.50s">&gt;</text>
