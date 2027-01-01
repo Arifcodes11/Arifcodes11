@@ -41,7 +41,7 @@ arif@codeforge:~$ tree /opt/stack -L 2
 </p>
 
 <p align="center">
-  <img src="assets/profile/streak-banner-fixed3.gif" width="100%" alt="Contribution streak" />
+  <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/streak.svg" width="70.8%" alt="Contribution streak"/><img src="assets/profile/keyboard-only.gif" width="28.4%" alt="Anime coding hands"/>
 </p>
 
 <p align="right">
