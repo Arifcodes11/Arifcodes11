@@ -61,13 +61,9 @@ arif@codeforge:~$ tree /opt/stack -L 2
   <a href="https://cocosmart-kappa.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-cocosmart.svg" width="24%" align="left" alt="cocosmart live"/></a>
   <a href="https://tomato-disease-detection-roan.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-tomato-leaf-ai.svg" width="24%" align="left" alt="tomato-leaf-ai live"/></a>
 </p>
-<br clear="all"/>
 </p>
-<br clear="all"/>
 </p>
-<br clear="all"/>
 </p>
-<br clear="all"/>
 </p>
 </p>
 </p>
