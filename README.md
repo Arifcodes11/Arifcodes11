@@ -44,19 +44,19 @@ arif@codeforge:~$ tree /opt/stack -L 2
 <p align="center">
 <p align="center">
 <p align="center">
-<table><tr><td width="71%">
-<a href="https://arifcodes11.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal11-screen.svg" width="100%" alt="Project feed"/></a>
-</td><td width="24%">
-<a href="https://flowforge-neon-tau.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-flowforge.svg" width="100%" alt="flowforge live"/></a>
-<a href="https://gettaskflowpro.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-taskflow-pro.svg" width="100%" alt="taskflow-pro live"/></a>
-<a href="https://bayzo.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-bayzo.svg" width="100%" alt="bayzo live"/></a>
-<a href="https://meetzo.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-meetzo.svg" width="100%" alt="meetzo live"/></a>
-<a href="https://getdevledger.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-devledger-api.svg" width="100%" alt="devledger-api live"/></a>
-<a href="https://getmindos.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-mindos.svg" width="100%" alt="mindos live"/></a>
-<a href="https://getaegisvision.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-aegis-vision.svg" width="100%" alt="aegis-vision live"/></a>
-<a href="https://cocosmart-kappa.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-cocosmart.svg" width="100%" alt="cocosmart live"/></a>
-<a href="https://tomato-disease-detection-roan.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-tomato-leaf-ai.svg" width="100%" alt="tomato-leaf-ai live"/></a>
-</td></tr></table>
+<p>
+  <a href="https://arifcodes11.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal11-screen.svg" width="71%" align="left" alt="Project feed"/></a>
+  <a href="https://flowforge-neon-tau.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-flowforge.svg" width="24%" align="left" alt="flowforge live"/></a>
+  <a href="https://gettaskflowpro.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-taskflow-pro.svg" width="24%" align="left" alt="taskflow-pro live"/></a>
+  <a href="https://bayzo.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-bayzo.svg" width="24%" align="left" alt="bayzo live"/></a>
+  <a href="https://meetzo.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-meetzo.svg" width="24%" align="left" alt="meetzo live"/></a>
+  <a href="https://getdevledger.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-devledger-api.svg" width="24%" align="left" alt="devledger-api live"/></a>
+  <a href="https://getmindos.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-mindos.svg" width="24%" align="left" alt="mindos live"/></a>
+  <a href="https://getaegisvision.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-aegis-vision.svg" width="24%" align="left" alt="aegis-vision live"/></a>
+  <a href="https://cocosmart-kappa.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-cocosmart.svg" width="24%" align="left" alt="cocosmart live"/></a>
+  <a href="https://tomato-disease-detection-roan.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-tomato-leaf-ai.svg" width="24%" align="left" alt="tomato-leaf-ai live"/></a>
+</p>
+<br clear="all"/>
 
 
 <p align="center">
