@@ -40,7 +40,7 @@ arif@codeforge:~$ tree /opt/stack -L 2
 <p align="center">
 <p align="center">
 <p align="center">
-  <a href="https://arifcodes11.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal2.svg#tall" width="100%" alt="Project feed"/></a>
+  <a href="https://arifcodes11.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal2.svg#tall" width="82%" alt="Project feed"/></a>
 </p>
 </p>
 </p>
