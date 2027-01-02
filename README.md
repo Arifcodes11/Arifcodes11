@@ -34,16 +34,6 @@ arif@codeforge:~$ tree /opt/stack -L 2
 ```
 
 <p align="center">
-<p align="center">
-<p align="center">
-<p align="center">
-<p align="center">
-<p align="center">
-<p align="center">
-<p align="center">
-<p align="center">
-<p align="center">
-<p align="center">
 <p>
   <a href="https://arifcodes11.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal11-screen.svg" width="72.4%" align="left" alt="Project feed"/></a>
   <a href="https://flowforge-neon-tau.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-flowforge.svg" width="24.6%" align="top" alt="flowforge live"/></a><br/>
