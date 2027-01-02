@@ -44,17 +44,9 @@ arif@codeforge:~$ tree /opt/stack -L 2
 <p align="center">
 <p align="center">
 <p align="center">
-<a href="https://flowforge-neon-tau.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r0" width="28%" alt="live"/></a>
-<a href="https://gettaskflowpro.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r1" width="28%" alt="live"/></a>
-<a href="https://bayzo.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r2" width="28%" alt="live"/></a>
-<a href="https://meetzo.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r3" width="28%" alt="live"/></a>
-<a href="https://getdevledger.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r4" width="28%" alt="live"/></a>
-<a href="https://getmindos.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r5" width="28%" alt="live"/></a>
-<a href="https://getaegisvision.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r6" width="28%" alt="live"/></a>
-<a href="https://cocosmart-kappa.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r7" width="28%" alt="live"/></a>
-<a href="https://tomato-disease-detection-roan.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r8" width="28%" alt="live"/></a>
-<img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#screen" width="72%" alt="Project feed"/>
-<br clear="all"/>
+<p align="center">
+  <a href="https://arifcodes11.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal11.svg" width="100%" alt="Project feed"/></a>
+</p>
 </p>
 </p>
 </p>
