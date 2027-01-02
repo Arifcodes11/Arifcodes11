@@ -44,9 +44,18 @@ arif@codeforge:~$ tree /opt/stack -L 2
 <p align="center">
 <p align="center">
 <p align="center">
-  <a href="https://arifcodes11.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal11.svg" width="100%" alt="Project feed"/></a>
+<a href="https://flowforge-neon-tau.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r0" width="28%" alt="live"/></a>
+<a href="https://gettaskflowpro.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r1" width="28%" alt="live"/></a>
+<a href="https://bayzo.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r2" width="28%" alt="live"/></a>
+<a href="https://meetzo.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r3" width="28%" alt="live"/></a>
+<a href="https://getdevledger.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r4" width="28%" alt="live"/></a>
+<a href="https://getmindos.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r5" width="28%" alt="live"/></a>
+<a href="https://getaegisvision.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r6" width="28%" alt="live"/></a>
+<a href="https://cocosmart-kappa.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r7" width="28%" alt="live"/></a>
+<a href="https://tomato-disease-detection-roan.vercel.app"><img align="right" src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#r8" width="28%" alt="live"/></a>
+<img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal13.svg#screen" width="72%" alt="Project feed"/>
+<br clear="all"/>
 </p>
-<p align="center"><sub><a href="https://flowforge-neon-tau.vercel.app">flowforge ↗</a> &nbsp;·&nbsp; <a href="https://gettaskflowpro.vercel.app">taskflow-pro ↗</a> &nbsp;·&nbsp; <a href="https://bayzo.vercel.app">bayzo ↗</a> &nbsp;·&nbsp; <a href="https://meetzo.vercel.app">meetzo ↗</a> &nbsp;·&nbsp; <a href="https://getdevledger.vercel.app">devledger ↗</a> &nbsp;·&nbsp; <a href="https://getmindos.vercel.app">mindos ↗</a> &nbsp;·&nbsp; <a href="https://getaegisvision.vercel.app">aegis-vision ↗</a> &nbsp;·&nbsp; <a href="https://cocosmart-kappa.vercel.app">cocosmart ↗</a> &nbsp;·&nbsp; <a href="https://tomato-disease-detection-roan.vercel.app">tomato ↗</a></sub></p>
 </p>
 </p>
 </p>
