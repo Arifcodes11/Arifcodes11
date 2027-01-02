@@ -1,11 +1,9 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/final.gif" alt="Coder on a rooftop in a dystopian city with UFOs" width="100%">
-</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=380&height=42&repeat=false&lines=Hello+World%2C+I'm+Mohammed+Arif%21" alt="Hello World, I'm Mohammed Arif!" width="49%"/>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2500&pause=1000&color=50F0FF&center=true&vCenter=true&width=380&height=42&lines=Software+Engineer+%7C+Backend+Developer;Java+%7C+Spring+Boot+%7C+Microservices+%7C+Kafka" alt="Roles" width="49%"/>
-</p>
 
 ```ini
 arif@codeforge:~$ cat /etc/arif/about.conf
@@ -46,53 +44,31 @@ arif@codeforge:~$ tree /opt/stack -L 2
 <p align="center">
 <p align="center">
 <p align="center">
-<p>
-<p>
-<p>
-<p>
-  <a href="https://arifcodes11.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal11-screen.svg" width="71%" align="left" alt="Project feed"/></a>
-  <a href="https://flowforge-neon-tau.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-flowforge.svg" width="24%" align="left" alt="flowforge live"/></a>
-  <a href="https://gettaskflowpro.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-taskflow-pro.svg" width="24%" align="left" alt="taskflow-pro live"/></a>
-  <a href="https://bayzo.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-bayzo.svg" width="24%" align="left" alt="bayzo live"/></a>
-  <a href="https://meetzo.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-meetzo.svg" width="24%" align="left" alt="meetzo live"/></a>
-  <a href="https://getdevledger.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-devledger-api.svg" width="24%" align="left" alt="devledger-api live"/></a>
-  <a href="https://getmindos.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-mindos.svg" width="24%" align="left" alt="mindos live"/></a>
-  <a href="https://getaegisvision.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-aegis-vision.svg" width="24%" align="left" alt="aegis-vision live"/></a>
-  <a href="https://cocosmart-kappa.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-cocosmart.svg" width="24%" align="left" alt="cocosmart live"/></a>
-  <a href="https://tomato-disease-detection-roan.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-tomato-leaf-ai.svg" width="24%" align="left" alt="tomato-leaf-ai live"/></a>
-</p>
-<br clear="all"/>
-</p>
-</p>
-</p>
-</p>
-</p>
-</p>
-</p>
-</p>
-</p>
-</p>
-</p>
-</p>
-</p>
-  <br/>
-</p>
+<table><tr><td width="71%">
+<a href="https://arifcodes11.vercel.app"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/signal11-screen.svg" width="100%" alt="Project feed"/></a>
+</td><td width="24%">
+<a href="https://flowforge-neon-tau.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-flowforge.svg" width="100%" alt="flowforge live"/></a>
+<a href="https://gettaskflowpro.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-taskflow-pro.svg" width="100%" alt="taskflow-pro live"/></a>
+<a href="https://bayzo.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-bayzo.svg" width="100%" alt="bayzo live"/></a>
+<a href="https://meetzo.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-meetzo.svg" width="100%" alt="meetzo live"/></a>
+<a href="https://getdevledger.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-devledger-api.svg" width="100%" alt="devledger-api live"/></a>
+<a href="https://getmindos.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-mindos.svg" width="100%" alt="mindos live"/></a>
+<a href="https://getaegisvision.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-aegis-vision.svg" width="100%" alt="aegis-vision live"/></a>
+<a href="https://cocosmart-kappa.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-cocosmart.svg" width="100%" alt="cocosmart live"/></a>
+<a href="https://tomato-disease-detection-roan.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-tomato-leaf-ai.svg" width="100%" alt="tomato-leaf-ai live"/></a>
+</td></tr></table>
 
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/stats.svg" width="62.3%" alt="GitHub Stats"/><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/langs.svg" width="37.7%" alt="Most Used Languages"/>
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/streak.svg" width="70.8%" alt="Contribution streak"/><img src="assets/profile/keyboard-only.gif" width="28.4%" alt="Anime coding hands"/>
-</p>
 
 <p align="right">
   <a href="https://arifcodes11.github.io"><b>&gt; ssh arif@codeforge</b></a>
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
-</p>
 
   <img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/profile/footer-scramble.svg" width="100%" alt="eat sleep code repeat"/>
