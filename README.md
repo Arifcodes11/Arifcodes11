@@ -44,10 +44,8 @@ arif@codeforge:~$ tree /opt/stack -L 2
   <a href="https://getmindos.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-mindos.svg" width="24.6%" align="top" alt="mindos live"/></a><br/>
   <a href="https://getaegisvision.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-aegis-vision.svg" width="24.6%" align="top" alt="aegis-vision live"/></a><br/>
   <a href="https://cocosmart-kappa.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-cocosmart.svg" width="24.6%" align="top" alt="cocosmart live"/></a><br/>
-  <a href="https://tomato-disease-detection-roan.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-tomato-leaf-ai.svg" width="24.6%" align="top" alt="tomato-leaf-ai live"/></a><br/>
+  <a href="https://tomato-disease-detection-roan.vercel.app/"><img src="https://raw.githubusercontent.com/Arifcodes11/Arifcodes11/main/assets/projects/row-tomato-leaf-ai.svg" width="24.6%" align="top" alt="tomato-leaf-ai live"/></a><br clear="all"/>
 </p>
-<br clear="all"/>
-<br/>
 
 
 <p align="center">
